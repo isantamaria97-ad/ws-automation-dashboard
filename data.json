@@ -1,17 +1,16 @@
 {
-  "lastUpdated": "2026-11-30T13:48:41.317126+00:00",
+  "lastUpdated": "2026-11-30T20:53:48.815438+00:00",
   "jira": {
     "summary": {
       "total": 503,
       "byStatus": {
         "IN UAT": 14,
+        "READY FOR RELEASE": 9,
         "Ready to QA": 1,
         "PENDING DEV DEPLOY": 3,
         "In Progress": 4,
         "Tech Review": 4,
         "Ready": 14,
-        "READY FOR RELEASE": 8,
-        "IN QA": 1,
         "Blocked": 3,
         "Done": 413,
         "Deprecated": 24,
@@ -20,13 +19,26 @@
     },
     "tickets": [
       {
+        "key": "WSC-1738",
+        "url": "https://e2x.atlassian.net/browse/WSC-1738",
+        "summary": "JS ERROR - ResizeObserver loop completed with undelivered notifications",
+        "status": "IN UAT",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-11-30T16:15:03.254+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
         "key": "WSC-1864",
         "url": "https://e2x.atlassian.net/browse/WSC-1864",
         "summary": "SEO - Include Product Colour in PDP H1",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
+        "status": "READY FOR RELEASE",
+        "statusCategory": "new",
         "assignee": "Juan Carlos Coello",
-        "updated": "2026-11-30T13:43:27.322+0000",
+        "updated": "2026-11-30T14:07:12.291+0000",
         "priority": "Major",
         "labels": []
       },
@@ -368,19 +380,6 @@
         "assignee": "Chiara Davies",
         "updated": "2026-11-27T15:35:42.513+0000",
         "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1738",
-        "url": "https://e2x.atlassian.net/browse/WSC-1738",
-        "summary": "JS ERROR - ResizeObserver loop completed with undelivered notifications",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-11-27T15:35:42.089+0000",
-        "priority": "Minor",
         "labels": [
           "Needs-QA"
         ]
