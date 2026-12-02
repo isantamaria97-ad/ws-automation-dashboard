@@ -1,95 +1,34 @@
 {
-  "lastUpdated": "2026-12-01T14:48:48.568056+00:00",
+  "lastUpdated": "2026-12-02T13:37:33.267058+00:00",
   "jira": {
     "summary": {
-      "total": 503,
+      "total": 504,
       "byStatus": {
-        "Ready": 14,
-        "IN UAT": 14,
-        "READY FOR RELEASE": 9,
         "Ready to QA": 1,
+        "To Do": 1,
         "PENDING DEV DEPLOY": 3,
-        "In Progress": 4,
-        "Tech Review": 4,
+        "Tech Review": 5,
+        "Ready": 13,
+        "READY FOR RELEASE": 2,
+        "Ready for Refinement": 1,
+        "IN UAT": 2,
+        "Done": 433,
+        "In Progress": 3,
         "Blocked": 3,
-        "Done": 413,
-        "Deprecated": 24,
-        "Backlog": 14
+        "Backlog": 14,
+        "Deprecated": 23
       }
     },
     "tickets": [
-      {
-        "key": "WSC-1813",
-        "url": "https://e2x.atlassian.net/browse/WSC-1813",
-        "summary": "PLP & PDP - new colour swatch process",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-01T12:42:40.091+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1738",
-        "url": "https://e2x.atlassian.net/browse/WSC-1738",
-        "summary": "JS ERROR - ResizeObserver loop completed with undelivered notifications",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-11-30T16:15:03.254+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1864",
-        "url": "https://e2x.atlassian.net/browse/WSC-1864",
-        "summary": "SEO - Include Product Colour in PDP H1",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "Juan Carlos Coello",
-        "updated": "2026-11-30T14:07:12.291+0000",
-        "priority": "Major",
-        "labels": []
-      },
-      {
-        "key": "WSC-1817",
-        "url": "https://e2x.atlassian.net/browse/WSC-1817",
-        "summary": "SALE BADGES - Amplience control",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-11-30T13:36:12.825+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
       {
         "key": "WSC-173",
         "url": "https://e2x.atlassian.net/browse/WSC-173",
         "summary": "SEO - fix to product schema for PDP for reviews and ratings",
         "status": "Ready to QA",
         "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-11-30T12:49:43.945+0000",
+        "assignee": "Rafael Paranagu\u00e1",
+        "updated": "2026-12-02T12:47:17.544+0000",
         "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1138",
-        "url": "https://e2x.atlassian.net/browse/WSC-1138",
-        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "Se\u00e1n Gray",
-        "updated": "2026-11-30T12:43:03.444+0000",
-        "priority": "Major",
         "labels": [
           "Needs-QA"
         ]
@@ -98,12 +37,25 @@
         "key": "WSC-1845",
         "url": "https://e2x.atlassian.net/browse/WSC-1845",
         "summary": "SPIKE - changing format of colour name in PDP URLs",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
+        "status": "To Do",
+        "statusCategory": "new",
         "assignee": "Se\u00e1n Gray",
-        "updated": "2026-11-30T12:28:18.917+0000",
+        "updated": "2026-12-02T12:46:00.234+0000",
         "priority": "Minor",
         "labels": []
+      },
+      {
+        "key": "WSC-1138",
+        "url": "https://e2x.atlassian.net/browse/WSC-1138",
+        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-02T12:45:18.300+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
       },
       {
         "key": "WSC-1838",
@@ -111,12 +63,331 @@
         "summary": "PDP - new source for image Alt Text",
         "status": "Tech Review",
         "statusCategory": "indeterminate",
-        "assignee": "Se\u00e1n Gray",
-        "updated": "2026-11-30T11:34:06.247+0000",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-02T12:45:12.015+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
         ]
+      },
+      {
+        "key": "WSC-481",
+        "url": "https://e2x.atlassian.net/browse/WSC-481",
+        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-02T12:39:04.297+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1813",
+        "url": "https://e2x.atlassian.net/browse/WSC-1813",
+        "summary": "PLP & PDP - new colour swatch process",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-02T12:36:28.172+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1898",
+        "url": "https://e2x.atlassian.net/browse/WSC-1898",
+        "summary": "[WSSD-794] - 404s",
+        "status": "READY FOR RELEASE",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-01T21:25:15.637+0000",
+        "priority": "Blocker",
+        "labels": []
+      },
+      {
+        "key": "WSC-1711",
+        "url": "https://e2x.atlassian.net/browse/WSC-1711",
+        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
+        "status": "Ready for Refinement",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-01T17:51:17.887+0000",
+        "priority": "Trivial",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1749",
+        "url": "https://e2x.atlassian.net/browse/WSC-1749",
+        "summary": "SPIKE> Passwordless Sign-In",
+        "status": "IN UAT",
+        "statusCategory": "indeterminate",
+        "assignee": "Stuart Young",
+        "updated": "2026-12-01T16:28:32.302+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-1869",
+        "url": "https://e2x.atlassian.net/browse/WSC-1869",
+        "summary": "PDP - badge position issue",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Unassigned",
+        "updated": "2026-12-01T16:26:09.442+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1864",
+        "url": "https://e2x.atlassian.net/browse/WSC-1864",
+        "summary": "SEO - Include Product Colour in PDP H1",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Juan Carlos Coello",
+        "updated": "2026-12-01T16:26:08.850+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-1856",
+        "url": "https://e2x.atlassian.net/browse/WSC-1856",
+        "summary": "SECURITY - Scrub Cloudflare credentials from Playwright trace artifacts",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-01T16:26:08.303+0000",
+        "priority": "Not Set",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1849",
+        "url": "https://e2x.atlassian.net/browse/WSC-1849",
+        "summary": "MOBILE CAT NAV - change to inactive categories",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Unassigned",
+        "updated": "2026-12-01T16:26:07.712+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1847",
+        "url": "https://e2x.atlassian.net/browse/WSC-1847",
+        "summary": "Upgrade checkout-js build tooling from Node 14 to Node 22 LTS",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-01T16:26:07.113+0000",
+        "priority": "Not Set",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1817",
+        "url": "https://e2x.atlassian.net/browse/WSC-1817",
+        "summary": "SALE BADGES - Amplience control",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-01T16:26:05.883+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1812",
+        "url": "https://e2x.atlassian.net/browse/WSC-1812",
+        "summary": "PERSONALISED CONTENT - preview URL by segment",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Juan Carlos Coello",
+        "updated": "2026-12-01T16:26:05.192+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA",
+          "accelerated"
+        ]
+      },
+      {
+        "key": "WSC-1811",
+        "url": "https://e2x.atlassian.net/browse/WSC-1811",
+        "summary": "PLP - Append Customer Facing Colour to Product Card Titles",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Juan Carlos Coello",
+        "updated": "2026-12-01T16:26:04.513+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1803",
+        "url": "https://e2x.atlassian.net/browse/WSC-1803",
+        "summary": "MINI BAG - minor adjustments",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-01T16:26:03.822+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1801",
+        "url": "https://e2x.atlassian.net/browse/WSC-1801",
+        "summary": "SHOP PAGE - SEO amendment",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-01T16:26:03.240+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1800",
+        "url": "https://e2x.atlassian.net/browse/WSC-1800",
+        "summary": "SHOP FINDER - SEO page enhancements",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Juan Carlos Coello",
+        "updated": "2026-12-01T16:26:02.628+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1791",
+        "url": "https://e2x.atlassian.net/browse/WSC-1791",
+        "summary": "API 404 error - https://www.whitestuff.com/api/ampl/getContent",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-01T16:26:02.039+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1782",
+        "url": "https://e2x.atlassian.net/browse/WSC-1782",
+        "summary": "CHECKOUT - Only UK: Calling for collection locations",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Juan Carlos Coello",
+        "updated": "2026-12-01T16:26:01.398+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1776",
+        "url": "https://e2x.atlassian.net/browse/WSC-1776",
+        "summary": "SLIM BANNER - personalisation",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-01T16:26:00.794+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1751",
+        "url": "https://e2x.atlassian.net/browse/WSC-1751",
+        "summary": "PDP - change where description is pulled from",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Juan Carlos Coello",
+        "updated": "2026-12-01T16:26:00.137+0000",
+        "priority": "Minor",
+        "labels": []
+      },
+      {
+        "key": "WSC-1738",
+        "url": "https://e2x.atlassian.net/browse/WSC-1738",
+        "summary": "JS ERROR - ResizeObserver loop completed with undelivered notifications",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-01T16:25:59.523+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1699",
+        "url": "https://e2x.atlassian.net/browse/WSC-1699",
+        "summary": "PLP - single image roll over issue",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-01T16:25:58.930+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1696",
+        "url": "https://e2x.atlassian.net/browse/WSC-1696",
+        "summary": "SEO TEXT BLOCK - minor amendment",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-01T16:25:58.333+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1694",
+        "url": "https://e2x.atlassian.net/browse/WSC-1694",
+        "summary": "SLIM BANNER - improve loading speed",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-01T16:25:57.655+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1401",
+        "url": "https://e2x.atlassian.net/browse/WSC-1401",
+        "summary": "PDP - Stylitics amendment",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-01T16:25:56.822+0000",
+        "priority": "Trivial",
+        "labels": []
       },
       {
         "key": "WSC-1876",
@@ -132,57 +403,6 @@
         ]
       },
       {
-        "key": "WSC-1751",
-        "url": "https://e2x.atlassian.net/browse/WSC-1751",
-        "summary": "PDP - change where description is pulled from",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "Juan Carlos Coello",
-        "updated": "2026-11-27T22:19:46.640+0000",
-        "priority": "Minor",
-        "labels": []
-      },
-      {
-        "key": "WSC-1803",
-        "url": "https://e2x.atlassian.net/browse/WSC-1803",
-        "summary": "MINI BAG - minor adjustments",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-11-27T21:30:04.239+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1869",
-        "url": "https://e2x.atlassian.net/browse/WSC-1869",
-        "summary": "PDP - badge position issue",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Unassigned",
-        "updated": "2026-11-27T20:53:57.381+0000",
-        "priority": "Minor",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1699",
-        "url": "https://e2x.atlassian.net/browse/WSC-1699",
-        "summary": "PLP - single image roll over issue",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-11-27T20:50:21.200+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
         "key": "WSC-1629",
         "url": "https://e2x.atlassian.net/browse/WSC-1629",
         "summary": "SPIKE - product family for multi-item products (PLP/PDP)",
@@ -191,30 +411,6 @@
         "assignee": "enmanuel.ramirez",
         "updated": "2026-11-27T20:41:00.372+0000",
         "priority": "Major",
-        "labels": []
-      },
-      {
-        "key": "WSC-1696",
-        "url": "https://e2x.atlassian.net/browse/WSC-1696",
-        "summary": "SEO TEXT BLOCK - minor amendment",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-11-27T18:51:00.813+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1401",
-        "url": "https://e2x.atlassian.net/browse/WSC-1401",
-        "summary": "PDP - Stylitics amendment",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-11-27T18:09:37.694+0000",
-        "priority": "Trivial",
         "labels": []
       },
       {
@@ -292,20 +488,6 @@
         "priority": "Major",
         "labels": [
           "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-481",
-        "url": "https://e2x.atlassian.net/browse/WSC-481",
-        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-11-27T15:37:28.272+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
         ]
       },
       {
@@ -409,45 +591,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1800",
-        "url": "https://e2x.atlassian.net/browse/WSC-1800",
-        "summary": "SHOP FINDER - SEO page enhancements",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "Juan Carlos Coello",
-        "updated": "2026-11-27T13:39:18.811+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1782",
-        "url": "https://e2x.atlassian.net/browse/WSC-1782",
-        "summary": "CHECKOUT - Only UK: Calling for collection locations",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "Juan Carlos Coello",
-        "updated": "2026-11-27T13:03:45.706+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1856",
-        "url": "https://e2x.atlassian.net/browse/WSC-1856",
-        "summary": "SECURITY - Scrub Cloudflare credentials from Playwright trace artifacts",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-11-26T17:51:32.881+0000",
-        "priority": "Not Set",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
         "key": "WSC-1854",
         "url": "https://e2x.atlassian.net/browse/WSC-1854",
         "summary": "TRUE FIT - in the mini bag",
@@ -459,123 +602,6 @@
         "labels": [
           "Needs-QA"
         ]
-      },
-      {
-        "key": "WSC-1849",
-        "url": "https://e2x.atlassian.net/browse/WSC-1849",
-        "summary": "MOBILE CAT NAV - change to inactive categories",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Unassigned",
-        "updated": "2026-11-26T15:12:01.070+0000",
-        "priority": "Minor",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1847",
-        "url": "https://e2x.atlassian.net/browse/WSC-1847",
-        "summary": "Upgrade checkout-js build tooling from Node 14 to Node 22 LTS",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-11-26T15:11:55.242+0000",
-        "priority": "Not Set",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1812",
-        "url": "https://e2x.atlassian.net/browse/WSC-1812",
-        "summary": "PERSONALISED CONTENT - preview URL by segment",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Juan Carlos Coello",
-        "updated": "2026-11-26T15:11:45.689+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA",
-          "accelerated"
-        ]
-      },
-      {
-        "key": "WSC-1811",
-        "url": "https://e2x.atlassian.net/browse/WSC-1811",
-        "summary": "PLP - Append Customer Facing Colour to Product Card Titles",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Juan Carlos Coello",
-        "updated": "2026-11-26T15:11:41.548+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1801",
-        "url": "https://e2x.atlassian.net/browse/WSC-1801",
-        "summary": "SHOP PAGE - SEO amendment",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-11-26T15:11:30.587+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1791",
-        "url": "https://e2x.atlassian.net/browse/WSC-1791",
-        "summary": "API 404 error - https://www.whitestuff.com/api/ampl/getContent",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-11-26T15:11:18.457+0000",
-        "priority": "Minor",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1776",
-        "url": "https://e2x.atlassian.net/browse/WSC-1776",
-        "summary": "SLIM BANNER - personalisation",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-11-26T15:11:07.841+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1694",
-        "url": "https://e2x.atlassian.net/browse/WSC-1694",
-        "summary": "SLIM BANNER - improve loading speed",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-11-26T15:10:50.586+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
-        "key": "WSC-1749",
-        "url": "https://e2x.atlassian.net/browse/WSC-1749",
-        "summary": "SPIKE> Passwordless Sign-In",
-        "status": "IN UAT",
-        "statusCategory": "indeterminate",
-        "assignee": "Stuart Young",
-        "updated": "2026-11-26T12:56:59.651+0000",
-        "priority": "Major",
-        "labels": []
       },
       {
         "key": "WSC-1875",
@@ -1095,19 +1121,6 @@
         "assignee": "Gerardo Romero",
         "updated": "2026-11-12T12:59:04.321+0000",
         "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1711",
-        "url": "https://e2x.atlassian.net/browse/WSC-1711",
-        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
-        "status": "Deprecated",
-        "statusCategory": "done",
-        "assignee": "Unassigned",
-        "updated": "2026-11-09T15:17:24.705+0000",
-        "priority": "Trivial",
         "labels": [
           "Needs-QA"
         ]
