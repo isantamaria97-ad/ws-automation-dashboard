@@ -1,25 +1,84 @@
 {
-  "lastUpdated": "2026-12-02T13:37:33.267058+00:00",
+  "lastUpdated": "2026-12-03T17:54:24.824416+00:00",
   "jira": {
     "summary": {
-      "total": 504,
+      "total": 505,
       "byStatus": {
-        "Ready to QA": 1,
+        "PENDING DEV DEPLOY": 4,
+        "Done": 435,
         "To Do": 1,
-        "PENDING DEV DEPLOY": 3,
-        "Tech Review": 5,
+        "Ready to QA": 1,
         "Ready": 13,
-        "READY FOR RELEASE": 2,
+        "Tech Review": 4,
         "Ready for Refinement": 1,
         "IN UAT": 2,
-        "Done": 433,
         "In Progress": 3,
         "Blocked": 3,
         "Backlog": 14,
-        "Deprecated": 23
+        "Deprecated": 23,
+        "READY FOR RELEASE": 1
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1138",
+        "url": "https://e2x.atlassian.net/browse/WSC-1138",
+        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-03T16:09:11.787+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1902",
+        "url": "https://e2x.atlassian.net/browse/WSC-1902",
+        "summary": "Upgrade @vsf-enterprise/bigcommerce-api to Alokai's patched release (ES-2999)",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Unassigned",
+        "updated": "2026-12-03T15:17:04.484+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1845",
+        "url": "https://e2x.atlassian.net/browse/WSC-1845",
+        "summary": "SPIKE - changing format of colour name in PDP URLs",
+        "status": "To Do",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-03T13:48:16.151+0000",
+        "priority": "Minor",
+        "labels": []
+      },
+      {
+        "key": "WSC-1898",
+        "url": "https://e2x.atlassian.net/browse/WSC-1898",
+        "summary": "[WSSD-794] - 404s",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-03T12:09:53.449+0000",
+        "priority": "Blocker",
+        "labels": []
+      },
+      {
+        "key": "WSC-1838",
+        "url": "https://e2x.atlassian.net/browse/WSC-1838",
+        "summary": "PDP - new source for image Alt Text",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-02T23:24:00.955+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
       {
         "key": "WSC-173",
         "url": "https://e2x.atlassian.net/browse/WSC-173",
@@ -29,43 +88,6 @@
         "assignee": "Rafael Paranagu\u00e1",
         "updated": "2026-12-02T12:47:17.544+0000",
         "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1845",
-        "url": "https://e2x.atlassian.net/browse/WSC-1845",
-        "summary": "SPIKE - changing format of colour name in PDP URLs",
-        "status": "To Do",
-        "statusCategory": "new",
-        "assignee": "Se\u00e1n Gray",
-        "updated": "2026-12-02T12:46:00.234+0000",
-        "priority": "Minor",
-        "labels": []
-      },
-      {
-        "key": "WSC-1138",
-        "url": "https://e2x.atlassian.net/browse/WSC-1138",
-        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-02T12:45:18.300+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1838",
-        "url": "https://e2x.atlassian.net/browse/WSC-1838",
-        "summary": "PDP - new source for image Alt Text",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-02T12:45:12.015+0000",
-        "priority": "Major",
         "labels": [
           "Needs-QA"
         ]
@@ -96,17 +118,6 @@
         "labels": [
           "Needs-QA"
         ]
-      },
-      {
-        "key": "WSC-1898",
-        "url": "https://e2x.atlassian.net/browse/WSC-1898",
-        "summary": "[WSSD-794] - 404s",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-01T21:25:15.637+0000",
-        "priority": "Blocker",
-        "labels": []
       },
       {
         "key": "WSC-1711",
