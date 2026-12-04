@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-03T17:54:24.824416+00:00",
+  "lastUpdated": "2026-12-04T10:07:13.867981+00:00",
   "jira": {
     "summary": {
       "total": 505,
       "byStatus": {
-        "PENDING DEV DEPLOY": 4,
+        "Ready to QA": 4,
+        "In Progress": 3,
         "Done": 435,
         "To Do": 1,
-        "Ready to QA": 1,
-        "Ready": 13,
         "Tech Review": 4,
         "Ready for Refinement": 1,
         "IN UAT": 2,
-        "In Progress": 3,
+        "Ready": 12,
+        "PENDING DEV DEPLOY": 2,
         "Blocked": 3,
         "Backlog": 14,
         "Deprecated": 23,
@@ -24,10 +24,51 @@
         "key": "WSC-1138",
         "url": "https://e2x.atlassian.net/browse/WSC-1138",
         "summary": "GOOD STUFF - add preferred shop to 'My Details'",
-        "status": "PENDING DEV DEPLOY",
+        "status": "Ready to QA",
         "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-03T16:09:11.787+0000",
+        "assignee": "Unassigned",
+        "updated": "2026-12-04T09:54:20.088+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA",
+          "accelerated"
+        ]
+      },
+      {
+        "key": "WSC-481",
+        "url": "https://e2x.atlassian.net/browse/WSC-481",
+        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-03T22:56:09.457+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1865",
+        "url": "https://e2x.atlassian.net/browse/WSC-1865",
+        "summary": "[WSSD-787] - Implement Site-Wide Default Open Graph Image Fallback",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-03T22:50:48.986+0000",
+        "priority": "Minor",
+        "labels": [
+          "accelerated"
+        ]
+      },
+      {
+        "key": "WSC-1838",
+        "url": "https://e2x.atlassian.net/browse/WSC-1838",
+        "summary": "PDP - new source for image Alt Text",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-03T21:15:28.467+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
@@ -40,8 +81,19 @@
         "status": "Done",
         "statusCategory": "done",
         "assignee": "Unassigned",
-        "updated": "2026-12-03T15:17:04.484+0000",
+        "updated": "2026-12-03T21:03:08.585+0000",
         "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1898",
+        "url": "https://e2x.atlassian.net/browse/WSC-1898",
+        "summary": "[WSSD-794] - 404s",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-03T20:56:08.084+0000",
+        "priority": "Blocker",
         "labels": []
       },
       {
@@ -56,30 +108,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1898",
-        "url": "https://e2x.atlassian.net/browse/WSC-1898",
-        "summary": "[WSSD-794] - 404s",
-        "status": "Done",
-        "statusCategory": "done",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-03T12:09:53.449+0000",
-        "priority": "Blocker",
-        "labels": []
-      },
-      {
-        "key": "WSC-1838",
-        "url": "https://e2x.atlassian.net/browse/WSC-1838",
-        "summary": "PDP - new source for image Alt Text",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-02T23:24:00.955+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-173",
         "url": "https://e2x.atlassian.net/browse/WSC-173",
         "summary": "SEO - fix to product schema for PDP for reviews and ratings",
@@ -90,20 +118,6 @@
         "priority": "Minor",
         "labels": [
           "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-481",
-        "url": "https://e2x.atlassian.net/browse/WSC-481",
-        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-02T12:39:04.297+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
         ]
       },
       {
@@ -450,17 +464,6 @@
           "Needs-QA",
           "manualQA"
         ]
-      },
-      {
-        "key": "WSC-1865",
-        "url": "https://e2x.atlassian.net/browse/WSC-1865",
-        "summary": "[WSSD-787] - Implement Site-Wide Default Open Graph Image Fallback",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-11-27T16:56:56.321+0000",
-        "priority": "Minor",
-        "labels": []
       },
       {
         "key": "WSC-1863",
