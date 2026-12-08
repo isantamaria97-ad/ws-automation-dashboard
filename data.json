@@ -1,9 +1,10 @@
 {
-  "lastUpdated": "2026-12-08T10:07:38.518656+00:00",
+  "lastUpdated": "2026-12-08T23:13:59.170545+00:00",
   "jira": {
     "summary": {
       "total": 507,
       "byStatus": {
+        "Blocked": 3,
         "READY FOR RELEASE": 2,
         "IN QA": 2,
         "Done": 437,
@@ -12,7 +13,6 @@
         "QA Approved": 1,
         "PENDING DEV DEPLOY": 2,
         "Ready": 11,
-        "Blocked": 3,
         "To Do": 1,
         "Ready for Refinement": 1,
         "Backlog": 14,
@@ -21,6 +21,17 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1504",
+        "url": "https://e2x.atlassian.net/browse/WSC-1504",
+        "summary": "ACCOUNT CREATION - post purchase sign up bug",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-08T16:20:46.680+0000",
+        "priority": "Major",
+        "labels": []
+      },
       {
         "key": "WSC-1908",
         "url": "https://e2x.atlassian.net/browse/WSC-1908",
@@ -199,17 +210,6 @@
         "labels": [
           "Needs-QA"
         ]
-      },
-      {
-        "key": "WSC-1504",
-        "url": "https://e2x.atlassian.net/browse/WSC-1504",
-        "summary": "ACCOUNT CREATION - post purchase sign up bug",
-        "status": "Blocked",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-04T15:30:59.944+0000",
-        "priority": "Major",
-        "labels": []
       },
       {
         "key": "WSC-1863",
