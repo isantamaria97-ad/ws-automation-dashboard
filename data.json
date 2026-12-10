@@ -1,33 +1,179 @@
 {
-  "lastUpdated": "2026-12-10T02:33:05.183059+00:00",
+  "lastUpdated": "2026-12-10T19:18:43.343340+00:00",
   "jira": {
     "summary": {
-      "total": 508,
+      "total": 509,
       "byStatus": {
-        "READY FOR RELEASE": 3,
-        "Tech Review": 7,
-        "In Progress": 3,
-        "Blocked": 3,
-        "IN QA": 2,
-        "Done": 437,
-        "QA Approved": 1,
-        "PENDING DEV DEPLOY": 2,
+        "IN QA": 1,
+        "In Progress": 2,
         "Ready": 11,
+        "Tech Review": 9,
+        "Done": 438,
+        "RETURNED BY QA": 1,
         "Ready for Refinement": 1,
         "Backlog": 14,
+        "READY FOR RELEASE": 2,
+        "Blocked": 3,
+        "QA Approved": 1,
+        "PENDING DEV DEPLOY": 2,
         "Deprecated": 23,
         "IN UAT": 1
       }
     },
     "tickets": [
       {
+        "key": "WSC-1838",
+        "url": "https://e2x.atlassian.net/browse/WSC-1838",
+        "summary": "PDP - new source for image Alt Text",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-10T19:17:57.868+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-197",
+        "url": "https://e2x.atlassian.net/browse/WSC-197",
+        "summary": "CONTENT - component TwoColRow/TwoColTile - new mobile display option",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-10T18:45:23.383+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1854",
+        "url": "https://e2x.atlassian.net/browse/WSC-1854",
+        "summary": "TRUE FIT - in the mini bag",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-10T18:44:21.646+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1840",
+        "url": "https://e2x.atlassian.net/browse/WSC-1840",
+        "summary": "SEO - meta and OG changes on PDP",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-10T18:43:45.040+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1927",
+        "url": "https://e2x.atlassian.net/browse/WSC-1927",
+        "summary": "PLP/PDP - 'Added to Bag' amends ",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Chiara Davies",
+        "updated": "2026-12-10T18:11:25.487+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-1872",
+        "url": "https://e2x.atlassian.net/browse/WSC-1872",
+        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-10T15:28:15.555+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1643",
+        "url": "https://e2x.atlassian.net/browse/WSC-1643",
+        "summary": "Unmasking JS errors - vendor outreach",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-10T15:19:11.483+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED",
+          "standard"
+        ]
+      },
+      {
+        "key": "WSC-1865",
+        "url": "https://e2x.atlassian.net/browse/WSC-1865",
+        "summary": "[WSSD-787] - Implement Site-Wide Default Open Graph Image Fallback",
+        "status": "RETURNED BY QA",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-10T14:34:10.434+0000",
+        "priority": "Minor",
+        "labels": [
+          "accelerated"
+        ]
+      },
+      {
+        "key": "WSC-1711",
+        "url": "https://e2x.atlassian.net/browse/WSC-1711",
+        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
+        "status": "Ready for Refinement",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-10T12:52:56.032+0000",
+        "priority": "Trivial",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1619",
+        "url": "https://e2x.atlassian.net/browse/WSC-1619",
+        "summary": "Outbound request resilience: 429 backoff, concurrency limits & circuit breaking",
+        "status": "Backlog",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-10T12:52:46.633+0000",
+        "priority": "Critical",
+        "labels": [
+          "NO_QA_REQUIRED",
+          "co-build"
+        ]
+      },
+      {
+        "key": "WSC-1138",
+        "url": "https://e2x.atlassian.net/browse/WSC-1138",
+        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-10T12:38:33.343+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA",
+          "accelerated"
+        ]
+      },
+      {
         "key": "WSC-1909",
         "url": "https://e2x.atlassian.net/browse/WSC-1909",
         "summary": "Remove unused order endpoints from the middleware",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
+        "status": "Done",
+        "statusCategory": "done",
         "assignee": "Se\u00e1n Gray",
-        "updated": "2026-12-09T20:18:55.317+0000",
+        "updated": "2026-12-10T12:11:50.997+0000",
         "priority": "Critical",
         "labels": [
           "security"
@@ -56,19 +202,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1872",
-        "url": "https://e2x.atlassian.net/browse/WSC-1872",
-        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Chiara Davies",
-        "updated": "2026-12-09T10:58:23.706+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1504",
         "url": "https://e2x.atlassian.net/browse/WSC-1504",
         "summary": "ACCOUNT CREATION - post purchase sign up bug",
@@ -78,19 +211,6 @@
         "updated": "2026-12-08T16:20:46.680+0000",
         "priority": "Major",
         "labels": []
-      },
-      {
-        "key": "WSC-1865",
-        "url": "https://e2x.atlassian.net/browse/WSC-1865",
-        "summary": "[WSSD-787] - Implement Site-Wide Default Open Graph Image Fallback",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-07T20:13:13.281+0000",
-        "priority": "Minor",
-        "labels": [
-          "accelerated"
-        ]
       },
       {
         "key": "WSC-1907",
@@ -103,19 +223,6 @@
         "priority": "Major",
         "labels": [
           "accelerated"
-        ]
-      },
-      {
-        "key": "WSC-1838",
-        "url": "https://e2x.atlassian.net/browse/WSC-1838",
-        "summary": "PDP - new source for image Alt Text",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-07T19:40:16.196+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -154,20 +261,6 @@
         "updated": "2026-12-07T13:50:43.359+0000",
         "priority": "Blocker",
         "labels": []
-      },
-      {
-        "key": "WSC-1138",
-        "url": "https://e2x.atlassian.net/browse/WSC-1138",
-        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-04T17:14:56.583+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA",
-          "accelerated"
-        ]
       },
       {
         "key": "WSC-481",
@@ -296,20 +389,6 @@
         ]
       },
       {
-        "key": "WSC-197",
-        "url": "https://e2x.atlassian.net/browse/WSC-197",
-        "summary": "CONTENT - component TwoColRow/TwoColTile - new mobile display option",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-04T15:30:58.282+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
         "key": "WSC-1749",
         "url": "https://e2x.atlassian.net/browse/WSC-1749",
         "summary": "SPIKE> Passwordless Sign-In",
@@ -330,19 +409,6 @@
         "updated": "2026-12-03T21:03:08.585+0000",
         "priority": "Not Set",
         "labels": []
-      },
-      {
-        "key": "WSC-1711",
-        "url": "https://e2x.atlassian.net/browse/WSC-1711",
-        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
-        "status": "Ready for Refinement",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-01T17:51:17.887+0000",
-        "priority": "Trivial",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1869",
@@ -615,19 +681,6 @@
         ]
       },
       {
-        "key": "WSC-1840",
-        "url": "https://e2x.atlassian.net/browse/WSC-1840",
-        "summary": "SEO - meta and OG changes on PDP",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-11-27T17:16:04.338+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1841",
         "url": "https://e2x.atlassian.net/browse/WSC-1841",
         "summary": "MOBILE - category navigation",
@@ -639,19 +692,6 @@
         "labels": [
           "Needs-QA",
           "manualQA"
-        ]
-      },
-      {
-        "key": "WSC-1854",
-        "url": "https://e2x.atlassian.net/browse/WSC-1854",
-        "summary": "TRUE FIT - in the mini bag",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-11-26T17:37:25.736+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -901,20 +941,6 @@
         "labels": [
           "Needs-QA",
           "accelerated"
-        ]
-      },
-      {
-        "key": "WSC-1643",
-        "url": "https://e2x.atlassian.net/browse/WSC-1643",
-        "summary": "Unmasking JS errors - vendor outreach",
-        "status": "Done",
-        "statusCategory": "done",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-11-18T02:47:25.766+0000",
-        "priority": "Major",
-        "labels": [
-          "NO_QA_REQUIRED",
-          "standard"
         ]
       },
       {
@@ -2053,20 +2079,6 @@
         "updated": "2026-09-30T15:07:52.306+0100",
         "priority": "Major",
         "labels": []
-      },
-      {
-        "key": "WSC-1619",
-        "url": "https://e2x.atlassian.net/browse/WSC-1619",
-        "summary": "Outbound request resilience: 429 backoff, concurrency limits & circuit breaking",
-        "status": "Backlog",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-09-29T15:19:29.186+0100",
-        "priority": "Critical",
-        "labels": [
-          "NO_QA_REQUIRED",
-          "co-build"
-        ]
       },
       {
         "key": "WSC-1709",
