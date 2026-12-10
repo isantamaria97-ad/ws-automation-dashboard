@@ -1,19 +1,18 @@
 {
-  "lastUpdated": "2026-12-09T10:07:18.120336+00:00",
+  "lastUpdated": "2026-12-10T02:33:05.183059+00:00",
   "jira": {
     "summary": {
-      "total": 507,
+      "total": 508,
       "byStatus": {
+        "READY FOR RELEASE": 3,
+        "Tech Review": 7,
+        "In Progress": 3,
         "Blocked": 3,
-        "READY FOR RELEASE": 2,
         "IN QA": 2,
         "Done": 437,
-        "In Progress": 3,
-        "Tech Review": 6,
         "QA Approved": 1,
         "PENDING DEV DEPLOY": 2,
         "Ready": 11,
-        "To Do": 1,
         "Ready for Refinement": 1,
         "Backlog": 14,
         "Deprecated": 23,
@@ -21,6 +20,54 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1909",
+        "url": "https://e2x.atlassian.net/browse/WSC-1909",
+        "summary": "Remove unused order endpoints from the middleware",
+        "status": "READY FOR RELEASE",
+        "statusCategory": "new",
+        "assignee": "Se\u00e1n Gray",
+        "updated": "2026-12-09T20:18:55.317+0000",
+        "priority": "Critical",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1908",
+        "url": "https://e2x.atlassian.net/browse/WSC-1908",
+        "summary": "[Security] checkoutLogin accepts client-supplied customerId \u2192 account takeover",
+        "status": "READY FOR RELEASE",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-09T20:03:59.805+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1845",
+        "url": "https://e2x.atlassian.net/browse/WSC-1845",
+        "summary": "SPIKE - changing format of colour name in PDP URLs",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-09T17:30:15.735+0000",
+        "priority": "Minor",
+        "labels": []
+      },
+      {
+        "key": "WSC-1872",
+        "url": "https://e2x.atlassian.net/browse/WSC-1872",
+        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Chiara Davies",
+        "updated": "2026-12-09T10:58:23.706+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
       {
         "key": "WSC-1504",
         "url": "https://e2x.atlassian.net/browse/WSC-1504",
@@ -30,17 +77,6 @@
         "assignee": "enmanuel.ramirez",
         "updated": "2026-12-08T16:20:46.680+0000",
         "priority": "Major",
-        "labels": []
-      },
-      {
-        "key": "WSC-1908",
-        "url": "https://e2x.atlassian.net/browse/WSC-1908",
-        "summary": "[Security] checkoutLogin accepts client-supplied customerId \u2192 account takeover",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-07T20:39:03.708+0000",
-        "priority": "Not Set",
         "labels": []
       },
       {
@@ -77,19 +113,6 @@
         "statusCategory": "indeterminate",
         "assignee": "Gerardo Romero",
         "updated": "2026-12-07T19:40:16.196+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1872",
-        "url": "https://e2x.atlassian.net/browse/WSC-1872",
-        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Chiara Davies",
-        "updated": "2026-12-07T15:34:21.095+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
@@ -285,17 +308,6 @@
           "Needs-QA",
           "manualQA"
         ]
-      },
-      {
-        "key": "WSC-1845",
-        "url": "https://e2x.atlassian.net/browse/WSC-1845",
-        "summary": "SPIKE - changing format of colour name in PDP URLs",
-        "status": "To Do",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-04T15:30:57.966+0000",
-        "priority": "Minor",
-        "labels": []
       },
       {
         "key": "WSC-1749",
