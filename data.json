@@ -1,35 +1,256 @@
 {
-  "lastUpdated": "2026-12-11T09:59:38.525970+00:00",
+  "lastUpdated": "2026-12-12T05:19:53.770946+00:00",
   "jira": {
     "summary": {
-      "total": 509,
+      "total": 522,
       "byStatus": {
-        "QA Approved": 2,
-        "IN QA": 1,
-        "Done": 438,
-        "READY FOR RELEASE": 2,
-        "Tech Review": 9,
-        "Ready to QA": 2,
         "In Progress": 2,
-        "Ready": 11,
-        "Ready for Refinement": 1,
+        "Ready": 17,
+        "Blocked": 5,
+        "PENDING DEV DEPLOY": 6,
+        "Tech Review": 5,
+        "Done": 439,
+        "IN QA": 1,
+        "QA Approved": 3,
+        "Ready to QA": 2,
+        "To Do": 2,
+        "READY FOR RELEASE": 2,
         "Backlog": 14,
-        "Blocked": 3,
         "Deprecated": 23,
         "IN UAT": 1
       }
     },
     "tickets": [
       {
-        "key": "WSC-1865",
-        "url": "https://e2x.atlassian.net/browse/WSC-1865",
-        "summary": "[WSSD-787] - Implement Site-Wide Default Open Graph Image Fallback",
-        "status": "QA Approved",
+        "key": "WSC-1928",
+        "url": "https://e2x.atlassian.net/browse/WSC-1928",
+        "summary": "White Stuff \u2013 SiteSpect SSL Certificate Renewal (January 2027)",
+        "status": "In Progress",
         "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-11T02:08:03.269+0000",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T19:16:48.419+0000",
+        "priority": "Critical",
+        "labels": []
+      },
+      {
+        "key": "WSC-1840",
+        "url": "https://e2x.atlassian.net/browse/WSC-1840",
+        "summary": "SEO - meta and OG changes on PDP",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-11T19:16:43.650+0000",
         "priority": "Minor",
         "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1825",
+        "url": "https://e2x.atlassian.net/browse/WSC-1825",
+        "summary": "Spike: [WSSD-767] - 502 bad gateway",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T19:11:08.968+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1711",
+        "url": "https://e2x.atlassian.net/browse/WSC-1711",
+        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T19:01:20.328+0000",
+        "priority": "Trivial",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1846",
+        "url": "https://e2x.atlassian.net/browse/WSC-1846",
+        "summary": "[WSSD-777] - VSF promotion price issue",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T18:44:32.515+0000",
+        "priority": "Trivial",
+        "labels": []
+      },
+      {
+        "key": "WSC-1905",
+        "url": "https://e2x.atlassian.net/browse/WSC-1905",
+        "summary": "[WSSD-793] - [Snyk] Critical vulnerability: Command Injection in cross-spawn@7.0.6 (ad-caas-whitestuff)",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T18:43:33.466+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1925",
+        "url": "https://e2x.atlassian.net/browse/WSC-1925",
+        "summary": "[WSSD-798] - Snyk Vulnerability: Improper Certificate Validation",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T18:24:29.979+0000",
+        "priority": "Critical",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1868",
+        "url": "https://e2x.atlassian.net/browse/WSC-1868",
+        "summary": "CONTENT - new Recently Viewed carousel",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T18:21:25.332+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1916",
+        "url": "https://e2x.atlassian.net/browse/WSC-1916",
+        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T18:17:40.658+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1917",
+        "url": "https://e2x.atlassian.net/browse/WSC-1917",
+        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T18:17:37.718+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1915",
+        "url": "https://e2x.atlassian.net/browse/WSC-1915",
+        "summary": "Escape Constructor.io response JSON embedded in the ProductListing script tag (reflected XSS)",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T18:17:30.468+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1872",
+        "url": "https://e2x.atlassian.net/browse/WSC-1872",
+        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T18:15:21.004+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-197",
+        "url": "https://e2x.atlassian.net/browse/WSC-197",
+        "summary": "CONTENT - component TwoColRow/TwoColTile - new mobile display option",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T18:14:40.482+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-481",
+        "url": "https://e2x.atlassian.net/browse/WSC-481",
+        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T18:14:05.258+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1813",
+        "url": "https://e2x.atlassian.net/browse/WSC-1813",
+        "summary": "PLP & PDP - new colour swatch process",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T18:13:28.855+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1841",
+        "url": "https://e2x.atlassian.net/browse/WSC-1841",
+        "summary": "MOBILE - category navigation",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-11T17:50:34.081+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "accelerated",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1789",
+        "url": "https://e2x.atlassian.net/browse/WSC-1789",
+        "summary": "Enable automation gate for PR merges on VSF repository",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-11T15:26:15.164+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1138",
+        "url": "https://e2x.atlassian.net/browse/WSC-1138",
+        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-11T15:13:46.940+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA",
           "accelerated"
         ]
       },
@@ -37,14 +258,239 @@
         "key": "WSC-1838",
         "url": "https://e2x.atlassian.net/browse/WSC-1838",
         "summary": "PDP - new source for image Alt Text",
-        "status": "IN QA",
+        "status": "QA Approved",
         "statusCategory": "indeterminate",
         "assignee": "Gerardo Romero",
-        "updated": "2026-12-11T02:01:56.669+0000",
+        "updated": "2026-12-11T15:09:10.519+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
         ]
+      },
+      {
+        "key": "WSC-1879",
+        "url": "https://e2x.atlassian.net/browse/WSC-1879",
+        "summary": "AMPLIENCE - PLP Content Bottom Slot",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T14:24:26.166+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1854",
+        "url": "https://e2x.atlassian.net/browse/WSC-1854",
+        "summary": "TRUE FIT - in the mini bag",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-11T14:24:20.219+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1865",
+        "url": "https://e2x.atlassian.net/browse/WSC-1865",
+        "summary": "[WSSD-787] - Implement Site-Wide Default Open Graph Image Fallback",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-11T14:01:42.154+0000",
+        "priority": "Minor",
+        "labels": [
+          "accelerated"
+        ]
+      },
+      {
+        "key": "WSC-173",
+        "url": "https://e2x.atlassian.net/browse/WSC-173",
+        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "Rafael Paranagu\u00e1",
+        "updated": "2026-12-11T14:01:42.153+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1863",
+        "url": "https://e2x.atlassian.net/browse/WSC-1863",
+        "summary": "Allow orders with stock errors to move to Awaiting Fulfillment instead of blocking the Adyen webhook",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T14:01:21.200+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1629",
+        "url": "https://e2x.atlassian.net/browse/WSC-1629",
+        "summary": "SPIKE - product family for multi-item products (PLP/PDP)",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T14:01:21.086+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-1790",
+        "url": "https://e2x.atlassian.net/browse/WSC-1790",
+        "summary": "SECURITY - block public access to DEV & UAT",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T14:01:20.380+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1845",
+        "url": "https://e2x.atlassian.net/browse/WSC-1845",
+        "summary": "SPIKE - changing format of colour name in PDP URLs",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T14:01:19.648+0000",
+        "priority": "Minor",
+        "labels": []
+      },
+      {
+        "key": "WSC-1484",
+        "url": "https://e2x.atlassian.net/browse/WSC-1484",
+        "summary": "CSP Enforcement Rollout & Hardening",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T14:01:19.125+0000",
+        "priority": "Critical",
+        "labels": [
+          "CSP",
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1851",
+        "url": "https://e2x.atlassian.net/browse/WSC-1851",
+        "summary": "BAG - minor adjustments",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Stuart Young",
+        "updated": "2026-12-11T14:01:19.113+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1504",
+        "url": "https://e2x.atlassian.net/browse/WSC-1504",
+        "summary": "ACCOUNT CREATION - post purchase sign up bug",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-11T14:01:18.857+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-1852",
+        "url": "https://e2x.atlassian.net/browse/WSC-1852",
+        "summary": "PRICING - Was/Was/Now for markdown/sale items with a discount appled",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Chiara Davies",
+        "updated": "2026-12-11T14:01:18.855+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1914",
+        "url": "https://e2x.atlassian.net/browse/WSC-1914",
+        "summary": "CHECKOUT - postcode validation",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T13:46:04.384+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-368",
+        "url": "https://e2x.atlassian.net/browse/WSC-368",
+        "summary": "Consent Events to Bloomreach",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T13:42:58.839+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1766",
+        "url": "https://e2x.atlassian.net/browse/WSC-1766",
+        "summary": "VSF - Monetate Removal (1 of 2)",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T13:35:39.965+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1767",
+        "url": "https://e2x.atlassian.net/browse/WSC-1767",
+        "summary": " CHECKOUT - Monetate Removal (2 of 2)",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T13:35:34.566+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1859",
+        "url": "https://e2x.atlassian.net/browse/WSC-1859",
+        "summary": "SPIKE 2 of 2 - display promotional badges and pricing per customer segment",
+        "status": "To Do",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T13:31:26.205+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-1858",
+        "url": "https://e2x.atlassian.net/browse/WSC-1858",
+        "summary": "SPIKE 1 of 2  - display promotional badges and pricing only for Good Stuff customers",
+        "status": "To Do",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-11T13:31:24.659+0000",
+        "priority": "Major",
+        "labels": []
       },
       {
         "key": "WSC-1909",
@@ -84,86 +530,6 @@
         ]
       },
       {
-        "key": "WSC-1138",
-        "url": "https://e2x.atlassian.net/browse/WSC-1138",
-        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-10T19:51:18.019+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA",
-          "accelerated"
-        ]
-      },
-      {
-        "key": "WSC-1863",
-        "url": "https://e2x.atlassian.net/browse/WSC-1863",
-        "summary": "Allow orders with stock errors to move to Awaiting Fulfillment instead of blocking the Adyen webhook",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-10T19:39:47.125+0000",
-        "priority": "Major",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1851",
-        "url": "https://e2x.atlassian.net/browse/WSC-1851",
-        "summary": "BAG - minor adjustments",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "Stuart Young",
-        "updated": "2026-12-10T19:38:54.426+0000",
-        "priority": "Minor",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-197",
-        "url": "https://e2x.atlassian.net/browse/WSC-197",
-        "summary": "CONTENT - component TwoColRow/TwoColTile - new mobile display option",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-10T18:45:23.383+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
-        "key": "WSC-1854",
-        "url": "https://e2x.atlassian.net/browse/WSC-1854",
-        "summary": "TRUE FIT - in the mini bag",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-10T18:44:21.646+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1840",
-        "url": "https://e2x.atlassian.net/browse/WSC-1840",
-        "summary": "SEO - meta and OG changes on PDP",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-10T18:43:45.040+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1927",
         "url": "https://e2x.atlassian.net/browse/WSC-1927",
         "summary": "PLP/PDP - 'Added to Bag' amends ",
@@ -173,19 +539,6 @@
         "updated": "2026-12-10T18:11:25.487+0000",
         "priority": "Major",
         "labels": []
-      },
-      {
-        "key": "WSC-1872",
-        "url": "https://e2x.atlassian.net/browse/WSC-1872",
-        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-10T15:28:15.555+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1643",
@@ -199,19 +552,6 @@
         "labels": [
           "NO_QA_REQUIRED",
           "standard"
-        ]
-      },
-      {
-        "key": "WSC-1711",
-        "url": "https://e2x.atlassian.net/browse/WSC-1711",
-        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
-        "status": "Ready for Refinement",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-10T12:52:56.032+0000",
-        "priority": "Trivial",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -229,54 +569,6 @@
         ]
       },
       {
-        "key": "WSC-1845",
-        "url": "https://e2x.atlassian.net/browse/WSC-1845",
-        "summary": "SPIKE - changing format of colour name in PDP URLs",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-09T17:30:15.735+0000",
-        "priority": "Minor",
-        "labels": []
-      },
-      {
-        "key": "WSC-1504",
-        "url": "https://e2x.atlassian.net/browse/WSC-1504",
-        "summary": "ACCOUNT CREATION - post purchase sign up bug",
-        "status": "Blocked",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-08T16:20:46.680+0000",
-        "priority": "Major",
-        "labels": []
-      },
-      {
-        "key": "WSC-1868",
-        "url": "https://e2x.atlassian.net/browse/WSC-1868",
-        "summary": "CONTENT - new Recently Viewed carousel",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-07T15:34:16.787+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-173",
-        "url": "https://e2x.atlassian.net/browse/WSC-173",
-        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
-        "status": "QA Approved",
-        "statusCategory": "indeterminate",
-        "assignee": "Rafael Paranagu\u00e1",
-        "updated": "2026-12-07T14:00:01.035+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1898",
         "url": "https://e2x.atlassian.net/browse/WSC-1898",
         "summary": "[WSSD-794] - 404s",
@@ -286,106 +578,6 @@
         "updated": "2026-12-07T13:50:43.359+0000",
         "priority": "Blocker",
         "labels": []
-      },
-      {
-        "key": "WSC-481",
-        "url": "https://e2x.atlassian.net/browse/WSC-481",
-        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-04T15:58:42.390+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
-        "key": "WSC-1846",
-        "url": "https://e2x.atlassian.net/browse/WSC-1846",
-        "summary": "[WSSD-777] - VSF promotion price issue",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-04T15:31:00.691+0000",
-        "priority": "Trivial",
-        "labels": []
-      },
-      {
-        "key": "WSC-1484",
-        "url": "https://e2x.atlassian.net/browse/WSC-1484",
-        "summary": "CSP Enforcement Rollout & Hardening",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-04T15:31:00.234+0000",
-        "priority": "Critical",
-        "labels": [
-          "CSP",
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1852",
-        "url": "https://e2x.atlassian.net/browse/WSC-1852",
-        "summary": "PRICING - Was/Was/Now for markdown/sale items with a discount appled",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Chiara Davies",
-        "updated": "2026-12-04T15:30:59.991+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1629",
-        "url": "https://e2x.atlassian.net/browse/WSC-1629",
-        "summary": "SPIKE - product family for multi-item products (PLP/PDP)",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-04T15:30:59.386+0000",
-        "priority": "Major",
-        "labels": []
-      },
-      {
-        "key": "WSC-1789",
-        "url": "https://e2x.atlassian.net/browse/WSC-1789",
-        "summary": "Enable automation gate for PR merges on VSF repository",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-04T15:30:59.098+0000",
-        "priority": "Not Set",
-        "labels": []
-      },
-      {
-        "key": "WSC-1790",
-        "url": "https://e2x.atlassian.net/browse/WSC-1790",
-        "summary": "SECURITY - block public access to DEV & UAT",
-        "status": "Blocked",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-04T15:30:58.825+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1813",
-        "url": "https://e2x.atlassian.net/browse/WSC-1813",
-        "summary": "PLP & PDP - new colour swatch process",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-04T15:30:58.496+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1749",
@@ -680,20 +872,6 @@
         ]
       },
       {
-        "key": "WSC-1841",
-        "url": "https://e2x.atlassian.net/browse/WSC-1841",
-        "summary": "MOBILE - category navigation",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-11-27T16:58:37.023+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
         "key": "WSC-1875",
         "url": "https://e2x.atlassian.net/browse/WSC-1875",
         "summary": "PDP FINISHING TOUCHES - 2 OF 3",
@@ -714,19 +892,6 @@
         "statusCategory": "new",
         "assignee": "Chiara Davies",
         "updated": "2026-11-25T13:43:26.903+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1879",
-        "url": "https://e2x.atlassian.net/browse/WSC-1879",
-        "summary": "AMPLIENCE - PLP Content Bottom Slot",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-11-25T13:19:56.415+0000",
         "priority": "Minor",
         "labels": [
           "Needs-QA"
