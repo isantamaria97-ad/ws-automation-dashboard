@@ -1,23 +1,23 @@
 {
-  "lastUpdated": "2026-12-14T06:08:27.333769+00:00",
+  "lastUpdated": "2026-12-15T04:36:03.662042+00:00",
   "jira": {
     "summary": {
-      "total": 522,
+      "total": 526,
       "byStatus": {
         "In Progress": 2,
-        "Ready": 17,
-        "Blocked": 5,
-        "PENDING DEV DEPLOY": 6,
-        "Tech Review": 5,
-        "Done": 439,
         "IN QA": 1,
-        "QA Approved": 3,
+        "Tech Review": 6,
+        "PENDING DEV DEPLOY": 7,
+        "Ready": 18,
+        "Done": 440,
+        "Backlog": 15,
         "Ready to QA": 2,
+        "Blocked": 5,
+        "QA Approved": 3,
         "To Do": 2,
-        "READY FOR RELEASE": 2,
-        "Backlog": 14,
         "Deprecated": 23,
-        "IN UAT": 1
+        "IN UAT": 1,
+        "READY FOR RELEASE": 1
       }
     },
     "tickets": [
@@ -28,21 +28,148 @@
         "status": "In Progress",
         "statusCategory": "indeterminate",
         "assignee": "Unassigned",
-        "updated": "2026-12-11T19:16:48.419+0000",
+        "updated": "2026-12-15T02:55:50.818+0000",
         "priority": "Critical",
         "labels": []
+      },
+      {
+        "key": "WSC-1138",
+        "url": "https://e2x.atlassian.net/browse/WSC-1138",
+        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-15T02:44:31.525+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA",
+          "accelerated"
+        ]
+      },
+      {
+        "key": "WSC-1854",
+        "url": "https://e2x.atlassian.net/browse/WSC-1854",
+        "summary": "TRUE FIT - in the mini bag",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-14T20:43:30.574+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
       },
       {
         "key": "WSC-1840",
         "url": "https://e2x.atlassian.net/browse/WSC-1840",
         "summary": "SEO - meta and OG changes on PDP",
-        "status": "In Progress",
+        "status": "Tech Review",
         "statusCategory": "indeterminate",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-11T19:16:43.650+0000",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-14T20:43:20.669+0000",
         "priority": "Minor",
         "labels": [
           "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1929",
+        "url": "https://e2x.atlassian.net/browse/WSC-1929",
+        "summary": "Investigate a consistent and secure approach to email marketing preferences across BigCommerce and Bloomreach",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "jamie.moffatt",
+        "updated": "2026-12-14T20:19:27.873+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1868",
+        "url": "https://e2x.atlassian.net/browse/WSC-1868",
+        "summary": "CONTENT - new Recently Viewed carousel",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-14T18:11:22.102+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1390",
+        "url": "https://e2x.atlassian.net/browse/WSC-1390",
+        "summary": "Appointedd iframe embeds",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-14T16:03:34.691+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1118",
+        "url": "https://e2x.atlassian.net/browse/WSC-1118",
+        "summary": "CONTENT - Playable Iframe Auto-Height Blocked & Amplience template",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-14T16:02:59.796+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1908",
+        "url": "https://e2x.atlassian.net/browse/WSC-1908",
+        "summary": "[Security] checkoutLogin accepts client-supplied customerId \u2192 account takeover",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-14T15:22:21.466+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1799",
+        "url": "https://e2x.atlassian.net/browse/WSC-1799",
+        "summary": "[White Stuff] High Vulnerabilities Report - October 2026",
+        "status": "Backlog",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-14T13:36:05.153+0000",
+        "priority": "Not Set",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1932",
+        "url": "https://e2x.atlassian.net/browse/WSC-1932",
+        "summary": "[White Stuff] High Vulnerabilities Report - November 2026",
+        "status": "Backlog",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-14T13:36:02.801+0000",
+        "priority": "Not Set",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1863",
+        "url": "https://e2x.atlassian.net/browse/WSC-1863",
+        "summary": "Allow orders with stock errors to move to Awaiting Fulfillment instead of blocking the Adyen webhook",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-14T09:46:17.703+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED"
         ]
       },
       {
@@ -106,19 +233,6 @@
         "priority": "Critical",
         "labels": [
           "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1868",
-        "url": "https://e2x.atlassian.net/browse/WSC-1868",
-        "summary": "CONTENT - new Recently Viewed carousel",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-11T18:21:25.332+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -241,20 +355,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1138",
-        "url": "https://e2x.atlassian.net/browse/WSC-1138",
-        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-11T15:13:46.940+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA",
-          "accelerated"
-        ]
-      },
-      {
         "key": "WSC-1838",
         "url": "https://e2x.atlassian.net/browse/WSC-1838",
         "summary": "PDP - new source for image Alt Text",
@@ -275,19 +375,6 @@
         "statusCategory": "new",
         "assignee": "Unassigned",
         "updated": "2026-12-11T14:24:26.166+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1854",
-        "url": "https://e2x.atlassian.net/browse/WSC-1854",
-        "summary": "TRUE FIT - in the mini bag",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-11T14:24:20.219+0000",
         "priority": "Minor",
         "labels": [
           "Needs-QA"
@@ -317,19 +404,6 @@
         "priority": "Minor",
         "labels": [
           "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1863",
-        "url": "https://e2x.atlassian.net/browse/WSC-1863",
-        "summary": "Allow orders with stock errors to move to Awaiting Fulfillment instead of blocking the Adyen webhook",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-11T14:01:21.200+0000",
-        "priority": "Major",
-        "labels": [
-          "NO_QA_REQUIRED"
         ]
       },
       {
@@ -504,17 +578,6 @@
         "labels": [
           "security"
         ]
-      },
-      {
-        "key": "WSC-1908",
-        "url": "https://e2x.atlassian.net/browse/WSC-1908",
-        "summary": "[Security] checkoutLogin accepts client-supplied customerId \u2192 account takeover",
-        "status": "READY FOR RELEASE",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-10T21:52:39.480+0000",
-        "priority": "Not Set",
-        "labels": []
       },
       {
         "key": "WSC-1907",
@@ -1981,19 +2044,6 @@
         "updated": "2026-10-06T21:10:08.700+0100",
         "priority": "Major",
         "labels": []
-      },
-      {
-        "key": "WSC-1799",
-        "url": "https://e2x.atlassian.net/browse/WSC-1799",
-        "summary": "[White Stuff] High Vulnerabilities Report - September 2026",
-        "status": "Backlog",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-10-02T17:33:41.451+0100",
-        "priority": "Not Set",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
       },
       {
         "key": "WSC-1509",
@@ -6548,11 +6598,11 @@
       "scopeFolderName": "Regression"
     },
     "coverage": {
-      "total": 120,
-      "automated": 102,
+      "total": 121,
+      "automated": 103,
       "notAutomated": 18,
       "unclassified": 0,
-      "automatedPct": 85.0,
+      "automatedPct": 85.1,
       "byFolder": [
         {
           "folderId": null,
@@ -6567,10 +6617,10 @@
           "folderId": null,
           "name": "Other",
           "group": "Components",
-          "automated": 25,
+          "automated": 26,
           "notAutomated": 3,
           "unclassified": 0,
-          "total": 28
+          "total": 29
         },
         {
           "folderId": null,
@@ -6820,6 +6870,17 @@
       ]
     },
     "cases": [
+      {
+        "id": 165937,
+        "name": "Chosen Preferred Shop Is Saved To Bloomreach And Served Back On Reload",
+        "folderId": 20991,
+        "folderPath": "Regression",
+        "bucket": "automated",
+        "priority": {
+          "id": 2,
+          "name": "Normal"
+        }
+      },
       {
         "id": 161994,
         "name": "Find in store - Customer finds shops with stock from a UK PDP",
