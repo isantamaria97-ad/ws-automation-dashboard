@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-16T03:30:40.816603+00:00",
+  "lastUpdated": "2026-12-16T15:07:58.512818+00:00",
   "jira": {
     "summary": {
       "total": 529,
       "byStatus": {
+        "In Progress": 3,
+        "Tech Review": 8,
+        "Ready": 16,
         "Ready to QA": 3,
-        "Tech Review": 7,
-        "Done": 440,
-        "In Progress": 2,
         "IN QA": 1,
+        "Done": 440,
         "Ready for Refinement": 2,
         "Deprecated": 24,
         "QA Approved": 3,
-        "Ready": 18,
         "Backlog": 15,
         "Blocked": 5,
         "PENDING DEV DEPLOY": 5,
@@ -23,13 +23,90 @@
     },
     "tickets": [
       {
+        "key": "WSC-1917",
+        "url": "https://e2x.atlassian.net/browse/WSC-1917",
+        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Jessica Molinari Lacerda",
+        "updated": "2026-12-16T14:00:47.580+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1915",
+        "url": "https://e2x.atlassian.net/browse/WSC-1915",
+        "summary": "Escape Constructor.io response JSON embedded in the ProductListing script tag (reflected XSS)",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "Jessica Molinari Lacerda",
+        "updated": "2026-12-16T13:58:06.903+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1929",
+        "url": "https://e2x.atlassian.net/browse/WSC-1929",
+        "summary": "Investigate a consistent and secure approach to email marketing preferences across BigCommerce and Bloomreach",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-16T12:54:05.221+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1484",
+        "url": "https://e2x.atlassian.net/browse/WSC-1484",
+        "summary": "CSP Enforcement Rollout & Hardening",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-16T12:47:29.724+0000",
+        "priority": "Critical",
+        "labels": [
+          "CSP",
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
         "key": "WSC-1813",
         "url": "https://e2x.atlassian.net/browse/WSC-1813",
         "summary": "PLP & PDP - new colour swatch process",
         "status": "Ready to QA",
         "statusCategory": "new",
         "assignee": "Gerardo Romero",
-        "updated": "2026-12-15T22:46:33.862+0000",
+        "updated": "2026-12-16T12:12:38.912+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1916",
+        "url": "https://e2x.atlassian.net/browse/WSC-1916",
+        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Jessica Molinari Lacerda",
+        "updated": "2026-12-16T10:37:53.151+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1868",
+        "url": "https://e2x.atlassian.net/browse/WSC-1868",
+        "summary": "CONTENT - new Recently Viewed carousel",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-16T05:45:43.442+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
@@ -71,19 +148,6 @@
         "updated": "2026-12-15T15:35:10.602+0000",
         "priority": "Not Set",
         "labels": []
-      },
-      {
-        "key": "WSC-1868",
-        "url": "https://e2x.atlassian.net/browse/WSC-1868",
-        "summary": "CONTENT - new Recently Viewed carousel",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-15T15:31:43.834+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1938",
@@ -161,17 +225,6 @@
         "labels": [
           "Needs-QA"
         ]
-      },
-      {
-        "key": "WSC-1929",
-        "url": "https://e2x.atlassian.net/browse/WSC-1929",
-        "summary": "Investigate a consistent and secure approach to email marketing preferences across BigCommerce and Bloomreach",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "jamie.moffatt",
-        "updated": "2026-12-14T20:19:27.873+0000",
-        "priority": "Not Set",
-        "labels": []
       },
       {
         "key": "WSC-1390",
@@ -255,8 +308,8 @@
         "summary": "Spike: [WSSD-767] - 502 bad gateway",
         "status": "Ready",
         "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-11T19:11:08.968+0000",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-16T15:07:48.300+0000",
         "priority": "Major",
         "labels": [
           "NO_QA_REQUIRED"
@@ -310,45 +363,6 @@
         "priority": "Critical",
         "labels": [
           "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1916",
-        "url": "https://e2x.atlassian.net/browse/WSC-1916",
-        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-11T18:17:40.658+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
-        ]
-      },
-      {
-        "key": "WSC-1917",
-        "url": "https://e2x.atlassian.net/browse/WSC-1917",
-        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-11T18:17:37.718+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
-        ]
-      },
-      {
-        "key": "WSC-1915",
-        "url": "https://e2x.atlassian.net/browse/WSC-1915",
-        "summary": "Escape Constructor.io response JSON embedded in the ProductListing script tag (reflected XSS)",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-11T18:17:30.468+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
         ]
       },
       {
@@ -491,20 +505,6 @@
         "updated": "2026-12-11T14:01:19.648+0000",
         "priority": "Minor",
         "labels": []
-      },
-      {
-        "key": "WSC-1484",
-        "url": "https://e2x.atlassian.net/browse/WSC-1484",
-        "summary": "CSP Enforcement Rollout & Hardening",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-11T14:01:19.125+0000",
-        "priority": "Critical",
-        "labels": [
-          "CSP",
-          "NO_QA_REQUIRED"
-        ]
       },
       {
         "key": "WSC-1851",
