@@ -1,21 +1,22 @@
 {
-  "lastUpdated": "2026-12-16T15:07:58.512818+00:00",
+  "lastUpdated": "2026-12-16T22:55:31.148429+00:00",
   "jira": {
     "summary": {
       "total": 529,
       "byStatus": {
-        "In Progress": 3,
-        "Tech Review": 8,
-        "Ready": 16,
-        "Ready to QA": 3,
+        "RETURNED BY QA": 1,
         "IN QA": 1,
+        "In Progress": 4,
+        "PENDING DEV DEPLOY": 7,
         "Done": 440,
+        "Blocked": 5,
+        "Ready": 14,
+        "Tech Review": 6,
+        "Ready to QA": 3,
         "Ready for Refinement": 2,
         "Deprecated": 24,
         "QA Approved": 3,
         "Backlog": 15,
-        "Blocked": 5,
-        "PENDING DEV DEPLOY": 5,
         "To Do": 2,
         "IN UAT": 1,
         "READY FOR RELEASE": 1
@@ -23,16 +24,154 @@
     },
     "tickets": [
       {
+        "key": "WSC-1868",
+        "url": "https://e2x.atlassian.net/browse/WSC-1868",
+        "summary": "CONTENT - new Recently Viewed carousel",
+        "status": "RETURNED BY QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Chiara Davies",
+        "updated": "2026-12-16T20:22:48.530+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
         "key": "WSC-1917",
         "url": "https://e2x.atlassian.net/browse/WSC-1917",
         "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
-        "status": "In Progress",
+        "status": "IN QA",
         "statusCategory": "indeterminate",
-        "assignee": "Jessica Molinari Lacerda",
-        "updated": "2026-12-16T14:00:47.580+0000",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-16T17:55:01.177+0000",
         "priority": "Major",
         "labels": [
           "security"
+        ]
+      },
+      {
+        "key": "WSC-1916",
+        "url": "https://e2x.atlassian.net/browse/WSC-1916",
+        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Jessica Molinari Lacerda",
+        "updated": "2026-12-16T17:04:14.723+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1846",
+        "url": "https://e2x.atlassian.net/browse/WSC-1846",
+        "summary": "[WSSD-777] - VSF promotion price issue",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-16T16:50:50.546+0000",
+        "priority": "Trivial",
+        "labels": []
+      },
+      {
+        "key": "WSC-1902",
+        "url": "https://e2x.atlassian.net/browse/WSC-1902",
+        "summary": "Upgrade @vsf-enterprise/bigcommerce-api to Alokai's patched release (ES-2999)",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Unassigned",
+        "updated": "2026-12-16T16:50:49.167+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1940",
+        "url": "https://e2x.atlassian.net/browse/WSC-1940",
+        "summary": "Review and Update Playwright Affected Testcases For Release 21.0",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-16T16:50:43.038+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1927",
+        "url": "https://e2x.atlassian.net/browse/WSC-1927",
+        "summary": "PLP/PDP - 'Added to Bag' amends ",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Chiara Davies",
+        "updated": "2026-12-16T16:47:58.582+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-173",
+        "url": "https://e2x.atlassian.net/browse/WSC-173",
+        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-16T15:40:54.676+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1841",
+        "url": "https://e2x.atlassian.net/browse/WSC-1841",
+        "summary": "MOBILE - category navigation",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-16T15:40:52.148+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "accelerated",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1711",
+        "url": "https://e2x.atlassian.net/browse/WSC-1711",
+        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-16T15:11:08.981+0000",
+        "priority": "Trivial",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1484",
+        "url": "https://e2x.atlassian.net/browse/WSC-1484",
+        "summary": "CSP Enforcement Rollout & Hardening",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-16T15:10:27.942+0000",
+        "priority": "Critical",
+        "labels": [
+          "CSP",
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1825",
+        "url": "https://e2x.atlassian.net/browse/WSC-1825",
+        "summary": "Spike: [WSSD-767] - 502 bad gateway",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-16T15:07:48.300+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED"
         ]
       },
       {
@@ -60,20 +199,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1484",
-        "url": "https://e2x.atlassian.net/browse/WSC-1484",
-        "summary": "CSP Enforcement Rollout & Hardening",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-16T12:47:29.724+0000",
-        "priority": "Critical",
-        "labels": [
-          "CSP",
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
         "key": "WSC-1813",
         "url": "https://e2x.atlassian.net/browse/WSC-1813",
         "summary": "PLP & PDP - new colour swatch process",
@@ -82,45 +207,6 @@
         "assignee": "Gerardo Romero",
         "updated": "2026-12-16T12:12:38.912+0000",
         "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1916",
-        "url": "https://e2x.atlassian.net/browse/WSC-1916",
-        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Jessica Molinari Lacerda",
-        "updated": "2026-12-16T10:37:53.151+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
-        ]
-      },
-      {
-        "key": "WSC-1868",
-        "url": "https://e2x.atlassian.net/browse/WSC-1868",
-        "summary": "CONTENT - new Recently Viewed carousel",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-16T05:45:43.442+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-173",
-        "url": "https://e2x.atlassian.net/browse/WSC-173",
-        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-15T22:41:09.276+0000",
-        "priority": "Minor",
         "labels": [
           "Needs-QA"
         ]
@@ -137,17 +223,6 @@
         "labels": [
           "Needs-QA"
         ]
-      },
-      {
-        "key": "WSC-1940",
-        "url": "https://e2x.atlassian.net/browse/WSC-1940",
-        "summary": "Review and Update Playwright Affected Testcases For Release 21.0",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-15T15:35:10.602+0000",
-        "priority": "Not Set",
-        "labels": []
       },
       {
         "key": "WSC-1938",
@@ -303,43 +378,6 @@
         ]
       },
       {
-        "key": "WSC-1825",
-        "url": "https://e2x.atlassian.net/browse/WSC-1825",
-        "summary": "Spike: [WSSD-767] - 502 bad gateway",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-16T15:07:48.300+0000",
-        "priority": "Major",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1711",
-        "url": "https://e2x.atlassian.net/browse/WSC-1711",
-        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
-        "status": "Blocked",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-11T19:01:20.328+0000",
-        "priority": "Trivial",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1846",
-        "url": "https://e2x.atlassian.net/browse/WSC-1846",
-        "summary": "[WSSD-777] - VSF promotion price issue",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-11T18:44:32.515+0000",
-        "priority": "Trivial",
-        "labels": []
-      },
-      {
         "key": "WSC-1905",
         "url": "https://e2x.atlassian.net/browse/WSC-1905",
         "summary": "[WSSD-793] - [Snyk] Critical vulnerability: Command Injection in cross-spawn@7.0.6 (ad-caas-whitestuff)",
@@ -403,21 +441,6 @@
         "priority": "Minor",
         "labels": [
           "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
-        "key": "WSC-1841",
-        "url": "https://e2x.atlassian.net/browse/WSC-1841",
-        "summary": "MOBILE - category navigation",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-11T17:50:34.081+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "accelerated",
           "manualQA"
         ]
       },
@@ -644,17 +667,6 @@
         ]
       },
       {
-        "key": "WSC-1927",
-        "url": "https://e2x.atlassian.net/browse/WSC-1927",
-        "summary": "PLP/PDP - 'Added to Bag' amends ",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Chiara Davies",
-        "updated": "2026-12-10T18:11:25.487+0000",
-        "priority": "Major",
-        "labels": []
-      },
-      {
         "key": "WSC-1643",
         "url": "https://e2x.atlassian.net/browse/WSC-1643",
         "summary": "Unmasking JS errors - vendor outreach",
@@ -702,17 +714,6 @@
         "assignee": "Stuart Young",
         "updated": "2026-12-04T13:54:53.254+0000",
         "priority": "Major",
-        "labels": []
-      },
-      {
-        "key": "WSC-1902",
-        "url": "https://e2x.atlassian.net/browse/WSC-1902",
-        "summary": "Upgrade @vsf-enterprise/bigcommerce-api to Alokai's patched release (ES-2999)",
-        "status": "Done",
-        "statusCategory": "done",
-        "assignee": "Unassigned",
-        "updated": "2026-12-03T21:03:08.585+0000",
-        "priority": "Not Set",
         "labels": []
       },
       {
