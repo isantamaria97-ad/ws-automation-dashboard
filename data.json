@@ -1,26 +1,143 @@
 {
-  "lastUpdated": "2026-12-15T04:36:03.662042+00:00",
+  "lastUpdated": "2026-12-16T03:30:40.816603+00:00",
   "jira": {
     "summary": {
-      "total": 526,
+      "total": 529,
       "byStatus": {
+        "Ready to QA": 3,
+        "Tech Review": 7,
+        "Done": 440,
         "In Progress": 2,
         "IN QA": 1,
-        "Tech Review": 6,
-        "PENDING DEV DEPLOY": 7,
-        "Ready": 18,
-        "Done": 440,
-        "Backlog": 15,
-        "Ready to QA": 2,
-        "Blocked": 5,
+        "Ready for Refinement": 2,
+        "Deprecated": 24,
         "QA Approved": 3,
+        "Ready": 18,
+        "Backlog": 15,
+        "Blocked": 5,
+        "PENDING DEV DEPLOY": 5,
         "To Do": 2,
-        "Deprecated": 23,
         "IN UAT": 1,
         "READY FOR RELEASE": 1
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1813",
+        "url": "https://e2x.atlassian.net/browse/WSC-1813",
+        "summary": "PLP & PDP - new colour swatch process",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-15T22:46:33.862+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-173",
+        "url": "https://e2x.atlassian.net/browse/WSC-173",
+        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-15T22:41:09.276+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1604",
+        "url": "https://e2x.atlassian.net/browse/WSC-1604",
+        "summary": "SALE BADGE - new colour",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-15T16:55:08.081+0000",
+        "priority": "Critical",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1940",
+        "url": "https://e2x.atlassian.net/browse/WSC-1940",
+        "summary": "Review and Update Playwright Affected Testcases For Release 21.0",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-15T15:35:10.602+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1868",
+        "url": "https://e2x.atlassian.net/browse/WSC-1868",
+        "summary": "CONTENT - new Recently Viewed carousel",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-15T15:31:43.834+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1938",
+        "url": "https://e2x.atlassian.net/browse/WSC-1938",
+        "summary": "Spike: [WSSD-805] - Content Square (CSQ) - PUT checkout billing-address endpoint \u2014 404",
+        "status": "Ready for Refinement",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-15T14:05:15.893+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1937",
+        "url": "https://e2x.atlassian.net/browse/WSC-1937",
+        "summary": "Spike: [WSSD-804] - ContentSquare (CSQ) - POST /api/talonone/updateCustomerSession \u2014 500",
+        "status": "Ready for Refinement",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-15T14:05:07.300+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1854",
+        "url": "https://e2x.atlassian.net/browse/WSC-1854",
+        "summary": "TRUE FIT - in the mini bag",
+        "status": "Deprecated",
+        "statusCategory": "done",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-15T12:41:22.383+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1138",
+        "url": "https://e2x.atlassian.net/browse/WSC-1138",
+        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-15T12:32:52.302+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA",
+          "accelerated"
+        ]
+      },
       {
         "key": "WSC-1928",
         "url": "https://e2x.atlassian.net/browse/WSC-1928",
@@ -31,33 +148,6 @@
         "updated": "2026-12-15T02:55:50.818+0000",
         "priority": "Critical",
         "labels": []
-      },
-      {
-        "key": "WSC-1138",
-        "url": "https://e2x.atlassian.net/browse/WSC-1138",
-        "summary": "GOOD STUFF - add preferred shop to 'My Details'",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-15T02:44:31.525+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA",
-          "accelerated"
-        ]
-      },
-      {
-        "key": "WSC-1854",
-        "url": "https://e2x.atlassian.net/browse/WSC-1854",
-        "summary": "TRUE FIT - in the mini bag",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-14T20:43:30.574+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1840",
@@ -82,19 +172,6 @@
         "updated": "2026-12-14T20:19:27.873+0000",
         "priority": "Not Set",
         "labels": []
-      },
-      {
-        "key": "WSC-1868",
-        "url": "https://e2x.atlassian.net/browse/WSC-1868",
-        "summary": "CONTENT - new Recently Viewed carousel",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-14T18:11:22.102+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1390",
@@ -316,19 +393,6 @@
         ]
       },
       {
-        "key": "WSC-1813",
-        "url": "https://e2x.atlassian.net/browse/WSC-1813",
-        "summary": "PLP & PDP - new colour swatch process",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-11T18:13:28.855+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1841",
         "url": "https://e2x.atlassian.net/browse/WSC-1841",
         "summary": "MOBILE - category navigation",
@@ -391,19 +455,6 @@
         "priority": "Minor",
         "labels": [
           "accelerated"
-        ]
-      },
-      {
-        "key": "WSC-173",
-        "url": "https://e2x.atlassian.net/browse/WSC-173",
-        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
-        "status": "QA Approved",
-        "statusCategory": "indeterminate",
-        "assignee": "Rafael Paranagu\u00e1",
-        "updated": "2026-12-11T14:01:42.153+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -1949,19 +2000,6 @@
         "updated": "2026-10-21T17:40:56.376+0100",
         "priority": "Major",
         "labels": []
-      },
-      {
-        "key": "WSC-1604",
-        "url": "https://e2x.atlassian.net/browse/WSC-1604",
-        "summary": "SALE BADGE - new colour",
-        "status": "Done",
-        "statusCategory": "done",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-10-15T19:59:44.103+0100",
-        "priority": "Critical",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1794",
