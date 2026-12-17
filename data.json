@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-17T04:57:23.615433+00:00",
+  "lastUpdated": "2026-12-17T14:54:51.262560+00:00",
   "jira": {
     "summary": {
-      "total": 529,
+      "total": 530,
       "byStatus": {
-        "In Progress": 5,
+        "Tech Review": 8,
+        "In Progress": 3,
         "Ready": 14,
+        "IN QA": 2,
+        "Ready for Refinement": 3,
         "RETURNED BY QA": 1,
-        "IN QA": 1,
         "PENDING DEV DEPLOY": 7,
         "Done": 440,
-        "Tech Review": 6,
-        "Ready to QA": 3,
-        "Ready for Refinement": 2,
         "Deprecated": 24,
         "QA Approved": 3,
         "Backlog": 15,
+        "Ready to QA": 2,
         "Blocked": 4,
         "To Do": 2,
         "IN UAT": 1,
@@ -24,30 +24,100 @@
     },
     "tickets": [
       {
+        "key": "WSC-1929",
+        "url": "https://e2x.atlassian.net/browse/WSC-1929",
+        "summary": "Investigate a consistent and secure approach to email marketing preferences across BigCommerce and Bloomreach",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-17T14:25:01.228+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-1928",
+        "url": "https://e2x.atlassian.net/browse/WSC-1928",
+        "summary": "White Stuff \u2013 SiteSpect SSL Certificate Renewal (January 2027)",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Unassigned",
+        "updated": "2026-12-17T14:22:20.405+0000",
+        "priority": "Critical",
+        "labels": []
+      },
+      {
+        "key": "WSC-1949",
+        "url": "https://e2x.atlassian.net/browse/WSC-1949",
+        "summary": "SLIM BANNER - content jumps when on more than 1 line",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-17T13:36:29.090+0000",
+        "priority": "Minor",
+        "labels": []
+      },
+      {
         "key": "WSC-1825",
         "url": "https://e2x.atlassian.net/browse/WSC-1825",
         "summary": "Spike: [WSSD-767] - 502 bad gateway",
-        "status": "In Progress",
+        "status": "Tech Review",
         "statusCategory": "indeterminate",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-17T02:43:46.700+0000",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-17T12:44:53.347+0000",
         "priority": "Major",
         "labels": [
           "NO_QA_REQUIRED"
         ]
       },
       {
+        "key": "WSC-1813",
+        "url": "https://e2x.atlassian.net/browse/WSC-1813",
+        "summary": "PLP & PDP - new colour swatch process",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-17T12:12:23.411+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
         "key": "WSC-1711",
         "url": "https://e2x.atlassian.net/browse/WSC-1711",
         "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
-        "status": "Ready",
+        "status": "Ready for Refinement",
         "statusCategory": "new",
         "assignee": "Alexander Talavera",
-        "updated": "2026-12-17T00:52:35.614+0000",
+        "updated": "2026-12-17T11:55:39.925+0000",
         "priority": "Trivial",
         "labels": [
           "Needs-QA"
         ]
+      },
+      {
+        "key": "WSC-1852",
+        "url": "https://e2x.atlassian.net/browse/WSC-1852",
+        "summary": "PRICING - Was/Was/Now for markdown/sale items with a discount appled",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Chiara Davies",
+        "updated": "2026-12-17T10:52:35.504+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1927",
+        "url": "https://e2x.atlassian.net/browse/WSC-1927",
+        "summary": "PLP/PDP - 'Added to Bag' amends ",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-17T10:30:10.917+0000",
+        "priority": "Major",
+        "labels": []
       },
       {
         "key": "WSC-1868",
@@ -122,17 +192,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1927",
-        "url": "https://e2x.atlassian.net/browse/WSC-1927",
-        "summary": "PLP/PDP - 'Added to Bag' amends ",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Chiara Davies",
-        "updated": "2026-12-16T16:47:58.582+0000",
-        "priority": "Major",
-        "labels": []
-      },
-      {
         "key": "WSC-173",
         "url": "https://e2x.atlassian.net/browse/WSC-173",
         "summary": "SEO - fix to product schema for PDP for reviews and ratings",
@@ -185,30 +244,6 @@
         "priority": "Major",
         "labels": [
           "security"
-        ]
-      },
-      {
-        "key": "WSC-1929",
-        "url": "https://e2x.atlassian.net/browse/WSC-1929",
-        "summary": "Investigate a consistent and secure approach to email marketing preferences across BigCommerce and Bloomreach",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-16T12:54:05.221+0000",
-        "priority": "Not Set",
-        "labels": []
-      },
-      {
-        "key": "WSC-1813",
-        "url": "https://e2x.atlassian.net/browse/WSC-1813",
-        "summary": "PLP & PDP - new colour swatch process",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-16T12:12:38.912+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -276,17 +311,6 @@
           "Needs-QA",
           "accelerated"
         ]
-      },
-      {
-        "key": "WSC-1928",
-        "url": "https://e2x.atlassian.net/browse/WSC-1928",
-        "summary": "White Stuff \u2013 SiteSpect SSL Certificate Renewal (January 2027)",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Unassigned",
-        "updated": "2026-12-15T02:55:50.818+0000",
-        "priority": "Critical",
-        "labels": []
       },
       {
         "key": "WSC-1840",
@@ -552,19 +576,6 @@
         "updated": "2026-12-11T14:01:18.857+0000",
         "priority": "Major",
         "labels": []
-      },
-      {
-        "key": "WSC-1852",
-        "url": "https://e2x.atlassian.net/browse/WSC-1852",
-        "summary": "PRICING - Was/Was/Now for markdown/sale items with a discount appled",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Chiara Davies",
-        "updated": "2026-12-11T14:01:18.855+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1914",
