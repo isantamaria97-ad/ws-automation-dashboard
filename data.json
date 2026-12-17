@@ -1,28 +1,54 @@
 {
-  "lastUpdated": "2026-12-16T22:55:31.148429+00:00",
+  "lastUpdated": "2026-12-17T04:57:23.615433+00:00",
   "jira": {
     "summary": {
       "total": 529,
       "byStatus": {
+        "In Progress": 5,
+        "Ready": 14,
         "RETURNED BY QA": 1,
         "IN QA": 1,
-        "In Progress": 4,
         "PENDING DEV DEPLOY": 7,
         "Done": 440,
-        "Blocked": 5,
-        "Ready": 14,
         "Tech Review": 6,
         "Ready to QA": 3,
         "Ready for Refinement": 2,
         "Deprecated": 24,
         "QA Approved": 3,
         "Backlog": 15,
+        "Blocked": 4,
         "To Do": 2,
         "IN UAT": 1,
         "READY FOR RELEASE": 1
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1825",
+        "url": "https://e2x.atlassian.net/browse/WSC-1825",
+        "summary": "Spike: [WSSD-767] - 502 bad gateway",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-17T02:43:46.700+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1711",
+        "url": "https://e2x.atlassian.net/browse/WSC-1711",
+        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-17T00:52:35.614+0000",
+        "priority": "Trivial",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
       {
         "key": "WSC-1868",
         "url": "https://e2x.atlassian.net/browse/WSC-1868",
@@ -135,19 +161,6 @@
         ]
       },
       {
-        "key": "WSC-1711",
-        "url": "https://e2x.atlassian.net/browse/WSC-1711",
-        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
-        "status": "Blocked",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-16T15:11:08.981+0000",
-        "priority": "Trivial",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1484",
         "url": "https://e2x.atlassian.net/browse/WSC-1484",
         "summary": "CSP Enforcement Rollout & Hardening",
@@ -158,19 +171,6 @@
         "priority": "Critical",
         "labels": [
           "CSP",
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1825",
-        "url": "https://e2x.atlassian.net/browse/WSC-1825",
-        "summary": "Spike: [WSSD-767] - 502 bad gateway",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-16T15:07:48.300+0000",
-        "priority": "Major",
-        "labels": [
           "NO_QA_REQUIRED"
         ]
       },
