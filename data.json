@@ -1,21 +1,20 @@
 {
-  "lastUpdated": "2026-12-17T14:54:51.262560+00:00",
+  "lastUpdated": "2026-12-17T20:20:45.367265+00:00",
   "jira": {
     "summary": {
-      "total": 530,
+      "total": 531,
       "byStatus": {
-        "Tech Review": 8,
-        "In Progress": 3,
+        "Backlog": 16,
+        "Ready to QA": 4,
+        "In Progress": 4,
+        "Tech Review": 7,
         "Ready": 14,
         "IN QA": 2,
         "Ready for Refinement": 3,
-        "RETURNED BY QA": 1,
-        "PENDING DEV DEPLOY": 7,
+        "PENDING DEV DEPLOY": 6,
         "Done": 440,
         "Deprecated": 24,
         "QA Approved": 3,
-        "Backlog": 15,
-        "Ready to QA": 2,
         "Blocked": 4,
         "To Do": 2,
         "IN UAT": 1,
@@ -23,6 +22,56 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1946",
+        "url": "https://e2x.atlassian.net/browse/WSC-1946",
+        "summary": "Unprioritised Bugs and Enhancements review",
+        "status": "Backlog",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-17T16:47:51.339+0000",
+        "priority": "Not Set",
+        "labels": []
+      },
+      {
+        "key": "WSC-173",
+        "url": "https://e2x.atlassian.net/browse/WSC-173",
+        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Rafael Paranagu\u00e1",
+        "updated": "2026-12-17T16:21:30.213+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1868",
+        "url": "https://e2x.atlassian.net/browse/WSC-1868",
+        "summary": "CONTENT - new Recently Viewed carousel",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-17T15:53:04.006+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1915",
+        "url": "https://e2x.atlassian.net/browse/WSC-1915",
+        "summary": "Escape Constructor.io response JSON embedded in the ProductListing script tag (reflected XSS)",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-17T15:13:25.815+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
       {
         "key": "WSC-1929",
         "url": "https://e2x.atlassian.net/browse/WSC-1929",
@@ -120,19 +169,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1868",
-        "url": "https://e2x.atlassian.net/browse/WSC-1868",
-        "summary": "CONTENT - new Recently Viewed carousel",
-        "status": "RETURNED BY QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Chiara Davies",
-        "updated": "2026-12-16T20:22:48.530+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1917",
         "url": "https://e2x.atlassian.net/browse/WSC-1917",
         "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
@@ -192,19 +228,6 @@
         "labels": []
       },
       {
-        "key": "WSC-173",
-        "url": "https://e2x.atlassian.net/browse/WSC-173",
-        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-16T15:40:54.676+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1841",
         "url": "https://e2x.atlassian.net/browse/WSC-1841",
         "summary": "MOBILE - category navigation",
@@ -231,19 +254,6 @@
         "labels": [
           "CSP",
           "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1915",
-        "url": "https://e2x.atlassian.net/browse/WSC-1915",
-        "summary": "Escape Constructor.io response JSON embedded in the ProductListing script tag (reflected XSS)",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "Jessica Molinari Lacerda",
-        "updated": "2026-12-16T13:58:06.903+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
         ]
       },
       {
