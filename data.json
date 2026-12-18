@@ -1,16 +1,16 @@
 {
-  "lastUpdated": "2026-12-17T20:20:45.367265+00:00",
+  "lastUpdated": "2026-12-18T04:20:32.253916+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
+        "Ready for Refinement": 3,
+        "Tech Review": 8,
         "Backlog": 16,
         "Ready to QA": 4,
         "In Progress": 4,
-        "Tech Review": 7,
-        "Ready": 14,
         "IN QA": 2,
-        "Ready for Refinement": 3,
+        "Ready": 13,
         "PENDING DEV DEPLOY": 6,
         "Done": 440,
         "Deprecated": 24,
@@ -22,6 +22,30 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1711",
+        "url": "https://e2x.atlassian.net/browse/WSC-1711",
+        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
+        "status": "Ready for Refinement",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-17T23:01:05.371+0000",
+        "priority": "Trivial",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1949",
+        "url": "https://e2x.atlassian.net/browse/WSC-1949",
+        "summary": "SLIM BANNER - content jumps when on more than 1 line",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-17T22:27:26.966+0000",
+        "priority": "Minor",
+        "labels": []
+      },
       {
         "key": "WSC-1946",
         "url": "https://e2x.atlassian.net/browse/WSC-1946",
@@ -95,17 +119,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1949",
-        "url": "https://e2x.atlassian.net/browse/WSC-1949",
-        "summary": "SLIM BANNER - content jumps when on more than 1 line",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-17T13:36:29.090+0000",
-        "priority": "Minor",
-        "labels": []
-      },
-      {
         "key": "WSC-1825",
         "url": "https://e2x.atlassian.net/browse/WSC-1825",
         "summary": "Spike: [WSSD-767] - 502 bad gateway",
@@ -127,19 +140,6 @@
         "assignee": "Gerardo Romero",
         "updated": "2026-12-17T12:12:23.411+0000",
         "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1711",
-        "url": "https://e2x.atlassian.net/browse/WSC-1711",
-        "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
-        "status": "Ready for Refinement",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-17T11:55:39.925+0000",
-        "priority": "Trivial",
         "labels": [
           "Needs-QA"
         ]
