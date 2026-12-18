@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-18T14:45:02.572046+00:00",
+  "lastUpdated": "2026-12-18T20:21:19.025779+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
+        "Blocked": 4,
         "Ready for Refinement": 3,
+        "IN QA": 2,
         "Ready": 13,
+        "Tech Review": 9,
         "Deprecated": 24,
         "QA Approved": 3,
         "PENDING DEV DEPLOY": 6,
-        "Tech Review": 8,
         "Ready to QA": 4,
-        "Blocked": 4,
-        "In Progress": 4,
-        "IN QA": 2,
+        "In Progress": 3,
         "Backlog": 16,
         "Done": 440,
         "To Do": 2,
@@ -22,6 +22,108 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1504",
+        "url": "https://e2x.atlassian.net/browse/WSC-1504",
+        "summary": "ACCOUNT CREATION - post purchase sign up bug",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-18T18:33:48.838+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-1937",
+        "url": "https://e2x.atlassian.net/browse/WSC-1937",
+        "summary": "Spike: [WSSD-804] - ContentSquare (CSQ) - POST /api/talonone/updateCustomerSession \u2014 500",
+        "status": "Ready for Refinement",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-18T18:03:03.901+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1938",
+        "url": "https://e2x.atlassian.net/browse/WSC-1938",
+        "summary": "Spike: [WSSD-805] - Content Square (CSQ) - PUT checkout billing-address endpoint \u2014 404",
+        "status": "Ready for Refinement",
+        "statusCategory": "new",
+        "assignee": "Alexander Talavera",
+        "updated": "2026-12-18T18:03:00.267+0000",
+        "priority": "Minor",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1813",
+        "url": "https://e2x.atlassian.net/browse/WSC-1813",
+        "summary": "PLP & PDP - new colour swatch process",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-18T16:29:50.367+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1925",
+        "url": "https://e2x.atlassian.net/browse/WSC-1925",
+        "summary": "[WSSD-798] - Snyk Vulnerability: Improper Certificate Validation",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-18T16:16:00.594+0000",
+        "priority": "Critical",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1767",
+        "url": "https://e2x.atlassian.net/browse/WSC-1767",
+        "summary": " CHECKOUT - Monetate Removal (2 of 2)",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-18T15:42:39.508+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1766",
+        "url": "https://e2x.atlassian.net/browse/WSC-1766",
+        "summary": "VSF - Monetate Removal (1 of 2)",
+        "status": "Ready",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-18T15:39:06.934+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1916",
+        "url": "https://e2x.atlassian.net/browse/WSC-1916",
+        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "Jessica Molinari Lacerda",
+        "updated": "2026-12-18T15:30:14.434+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
       {
         "key": "WSC-1711",
         "url": "https://e2x.atlassian.net/browse/WSC-1711",
@@ -179,17 +281,6 @@
         ]
       },
       {
-        "key": "WSC-1504",
-        "url": "https://e2x.atlassian.net/browse/WSC-1504",
-        "summary": "ACCOUNT CREATION - post purchase sign up bug",
-        "status": "Blocked",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T13:05:08.266+0000",
-        "priority": "Major",
-        "labels": []
-      },
-      {
         "key": "WSC-1852",
         "url": "https://e2x.atlassian.net/browse/WSC-1852",
         "summary": "PRICING - Was/Was/Now for markdown/sale items with a discount appled",
@@ -299,19 +390,6 @@
         ]
       },
       {
-        "key": "WSC-1813",
-        "url": "https://e2x.atlassian.net/browse/WSC-1813",
-        "summary": "PLP & PDP - new colour swatch process",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-18T13:05:06.980+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1949",
         "url": "https://e2x.atlassian.net/browse/WSC-1949",
         "summary": "SLIM BANNER - content jumps when on more than 1 line",
@@ -321,32 +399,6 @@
         "updated": "2026-12-18T13:05:06.979+0000",
         "priority": "Minor",
         "labels": []
-      },
-      {
-        "key": "WSC-1938",
-        "url": "https://e2x.atlassian.net/browse/WSC-1938",
-        "summary": "Spike: [WSSD-805] - Content Square (CSQ) - PUT checkout billing-address endpoint \u2014 404",
-        "status": "Ready for Refinement",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-18T10:53:09.250+0000",
-        "priority": "Minor",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1937",
-        "url": "https://e2x.atlassian.net/browse/WSC-1937",
-        "summary": "Spike: [WSSD-804] - ContentSquare (CSQ) - POST /api/talonone/updateCustomerSession \u2014 500",
-        "status": "Ready for Refinement",
-        "statusCategory": "new",
-        "assignee": "Alexander Talavera",
-        "updated": "2026-12-18T10:53:09.250+0000",
-        "priority": "Minor",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
       },
       {
         "key": "WSC-1390",
@@ -449,19 +501,6 @@
         ]
       },
       {
-        "key": "WSC-1916",
-        "url": "https://e2x.atlassian.net/browse/WSC-1916",
-        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Jessica Molinari Lacerda",
-        "updated": "2026-12-16T17:04:14.723+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
-        ]
-      },
-      {
         "key": "WSC-1902",
         "url": "https://e2x.atlassian.net/browse/WSC-1902",
         "summary": "Upgrade @vsf-enterprise/bigcommerce-api to Alokai's patched release (ES-2999)",
@@ -551,19 +590,6 @@
         ]
       },
       {
-        "key": "WSC-1925",
-        "url": "https://e2x.atlassian.net/browse/WSC-1925",
-        "summary": "[WSSD-798] - Snyk Vulnerability: Improper Certificate Validation",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-11T18:24:29.979+0000",
-        "priority": "Critical",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
         "key": "WSC-1789",
         "url": "https://e2x.atlassian.net/browse/WSC-1789",
         "summary": "Enable automation gate for PR merges on VSF repository",
@@ -608,32 +634,6 @@
         "statusCategory": "new",
         "assignee": "Unassigned",
         "updated": "2026-12-11T13:42:58.839+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1766",
-        "url": "https://e2x.atlassian.net/browse/WSC-1766",
-        "summary": "VSF - Monetate Removal (1 of 2)",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-11T13:35:39.965+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1767",
-        "url": "https://e2x.atlassian.net/browse/WSC-1767",
-        "summary": " CHECKOUT - Monetate Removal (2 of 2)",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-11T13:35:34.566+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
