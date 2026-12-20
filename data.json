@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-20T10:00:12.505618+00:00",
+  "lastUpdated": "2026-12-20T16:57:22.698142+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
+        "Ready to QA": 8,
+        "QA Approved": 4,
         "Blocked": 4,
         "Ready for Refinement": 3,
         "IN QA": 2,
         "Ready": 13,
         "Tech Review": 9,
         "Deprecated": 24,
-        "QA Approved": 3,
-        "PENDING DEV DEPLOY": 6,
-        "Ready to QA": 4,
+        "PENDING DEV DEPLOY": 1,
         "In Progress": 3,
         "Backlog": 16,
         "Done": 440,
@@ -22,6 +22,72 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-481",
+        "url": "https://e2x.atlassian.net/browse/WSC-481",
+        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-20T16:02:00.618+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1846",
+        "url": "https://e2x.atlassian.net/browse/WSC-1846",
+        "summary": "[WSSD-777] - VSF promotion price issue",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-20T16:01:43.997+0000",
+        "priority": "Trivial",
+        "labels": []
+      },
+      {
+        "key": "WSC-1841",
+        "url": "https://e2x.atlassian.net/browse/WSC-1841",
+        "summary": "MOBILE - category navigation",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-20T15:52:42.693+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "accelerated",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1872",
+        "url": "https://e2x.atlassian.net/browse/WSC-1872",
+        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-20T15:23:56.075+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1905",
+        "url": "https://e2x.atlassian.net/browse/WSC-1905",
+        "summary": "[WSSD-793] - [Snyk] Critical vulnerability: Command Injection in cross-spawn@7.0.6 (ad-caas-whitestuff)",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-20T15:23:23.619+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
       {
         "key": "WSC-1504",
         "url": "https://e2x.atlassian.net/browse/WSC-1504",
@@ -218,20 +284,6 @@
         ]
       },
       {
-        "key": "WSC-481",
-        "url": "https://e2x.atlassian.net/browse/WSC-481",
-        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T13:05:09.025+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
         "key": "WSC-1845",
         "url": "https://e2x.atlassian.net/browse/WSC-1845",
         "summary": "SPIKE - changing format of colour name in PDP URLs",
@@ -240,17 +292,6 @@
         "assignee": "enmanuel.ramirez",
         "updated": "2026-12-18T13:05:08.891+0000",
         "priority": "Minor",
-        "labels": []
-      },
-      {
-        "key": "WSC-1846",
-        "url": "https://e2x.atlassian.net/browse/WSC-1846",
-        "summary": "[WSSD-777] - VSF promotion price issue",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T13:05:08.649+0000",
-        "priority": "Trivial",
         "labels": []
       },
       {
@@ -371,19 +412,6 @@
         "statusCategory": "indeterminate",
         "assignee": "enmanuel.ramirez",
         "updated": "2026-12-18T13:05:07.334+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1872",
-        "url": "https://e2x.atlassian.net/browse/WSC-1872",
-        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T13:05:06.980+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
@@ -512,21 +540,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1841",
-        "url": "https://e2x.atlassian.net/browse/WSC-1841",
-        "summary": "MOBILE - category navigation",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-16T15:40:52.148+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "accelerated",
-          "manualQA"
-        ]
-      },
-      {
         "key": "WSC-1604",
         "url": "https://e2x.atlassian.net/browse/WSC-1604",
         "summary": "SALE BADGE - new colour",
@@ -572,19 +585,6 @@
         "assignee": "Unassigned",
         "updated": "2026-12-14T13:36:02.801+0000",
         "priority": "Not Set",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1905",
-        "url": "https://e2x.atlassian.net/browse/WSC-1905",
-        "summary": "[WSSD-793] - [Snyk] Critical vulnerability: Command Injection in cross-spawn@7.0.6 (ad-caas-whitestuff)",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-11T18:43:33.466+0000",
-        "priority": "Major",
         "labels": [
           "NO_QA_REQUIRED"
         ]
