@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-20T23:08:43.526855+00:00",
+  "lastUpdated": "2026-12-21T04:27:17.897023+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
-        "Ready to QA": 8,
+        "IN QA": 1,
+        "Ready to QA": 9,
         "QA Approved": 4,
         "Blocked": 4,
         "Ready for Refinement": 3,
-        "IN QA": 2,
         "Ready": 13,
         "Tech Review": 9,
         "Deprecated": 24,
@@ -22,6 +22,32 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1813",
+        "url": "https://e2x.atlassian.net/browse/WSC-1813",
+        "summary": "PLP & PDP - new colour swatch process",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T04:01:21.584+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1917",
+        "url": "https://e2x.atlassian.net/browse/WSC-1917",
+        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T03:34:20.761+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
       {
         "key": "WSC-481",
         "url": "https://e2x.atlassian.net/browse/WSC-481",
@@ -123,19 +149,6 @@
         "priority": "Minor",
         "labels": [
           "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1813",
-        "url": "https://e2x.atlassian.net/browse/WSC-1813",
-        "summary": "PLP & PDP - new colour swatch process",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-18T16:29:50.367+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -514,19 +527,6 @@
         "updated": "2026-12-17T10:30:10.917+0000",
         "priority": "Major",
         "labels": []
-      },
-      {
-        "key": "WSC-1917",
-        "url": "https://e2x.atlassian.net/browse/WSC-1917",
-        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-16T17:55:01.177+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
-        ]
       },
       {
         "key": "WSC-1902",
