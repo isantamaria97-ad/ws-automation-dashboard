@@ -1,19 +1,18 @@
 {
-  "lastUpdated": "2026-12-21T04:27:17.897023+00:00",
+  "lastUpdated": "2026-12-21T17:39:07.358824+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
-        "IN QA": 1,
         "Ready to QA": 9,
-        "QA Approved": 4,
-        "Blocked": 4,
+        "QA Approved": 6,
+        "Blocked": 5,
+        "IN QA": 1,
         "Ready for Refinement": 3,
         "Ready": 13,
-        "Tech Review": 9,
         "Deprecated": 24,
-        "PENDING DEV DEPLOY": 1,
-        "In Progress": 3,
+        "Tech Review": 8,
+        "In Progress": 2,
         "Backlog": 16,
         "Done": 440,
         "To Do": 2,
@@ -23,13 +22,119 @@
     },
     "tickets": [
       {
-        "key": "WSC-1813",
-        "url": "https://e2x.atlassian.net/browse/WSC-1813",
-        "summary": "PLP & PDP - new colour swatch process",
+        "key": "WSC-481",
+        "url": "https://e2x.atlassian.net/browse/WSC-481",
+        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T15:57:25.734+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1916",
+        "url": "https://e2x.atlassian.net/browse/WSC-1916",
+        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T15:15:18.104+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-173",
+        "url": "https://e2x.atlassian.net/browse/WSC-173",
+        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "Rafael Paranagu\u00e1",
+        "updated": "2026-12-21T14:38:37.152+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1868",
+        "url": "https://e2x.atlassian.net/browse/WSC-1868",
+        "summary": "CONTENT - new Recently Viewed carousel",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-21T14:10:28.814+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1872",
+        "url": "https://e2x.atlassian.net/browse/WSC-1872",
+        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
         "status": "IN QA",
         "statusCategory": "indeterminate",
         "assignee": "Gerardo Romero",
-        "updated": "2026-12-21T04:01:21.584+0000",
+        "updated": "2026-12-21T12:44:32.402+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-197",
+        "url": "https://e2x.atlassian.net/browse/WSC-197",
+        "summary": "CONTENT - component TwoColRow/TwoColTile - new mobile display option",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-21T12:33:34.144+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1846",
+        "url": "https://e2x.atlassian.net/browse/WSC-1846",
+        "summary": "[WSSD-777] - VSF promotion price issue",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T12:18:29.184+0000",
+        "priority": "Trivial",
+        "labels": []
+      },
+      {
+        "key": "WSC-1841",
+        "url": "https://e2x.atlassian.net/browse/WSC-1841",
+        "summary": "MOBILE - category navigation",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T12:18:24.410+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "accelerated",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1813",
+        "url": "https://e2x.atlassian.net/browse/WSC-1813",
+        "summary": "PLP & PDP - new colour swatch process",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T04:55:20.097+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
@@ -46,59 +151,6 @@
         "priority": "Major",
         "labels": [
           "security"
-        ]
-      },
-      {
-        "key": "WSC-481",
-        "url": "https://e2x.atlassian.net/browse/WSC-481",
-        "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-20T16:02:00.618+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
-        ]
-      },
-      {
-        "key": "WSC-1846",
-        "url": "https://e2x.atlassian.net/browse/WSC-1846",
-        "summary": "[WSSD-777] - VSF promotion price issue",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-20T16:01:43.997+0000",
-        "priority": "Trivial",
-        "labels": []
-      },
-      {
-        "key": "WSC-1841",
-        "url": "https://e2x.atlassian.net/browse/WSC-1841",
-        "summary": "MOBILE - category navigation",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-20T15:52:42.693+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "accelerated",
-          "manualQA"
-        ]
-      },
-      {
-        "key": "WSC-1872",
-        "url": "https://e2x.atlassian.net/browse/WSC-1872",
-        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-20T15:23:56.075+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -191,19 +243,6 @@
         ]
       },
       {
-        "key": "WSC-1916",
-        "url": "https://e2x.atlassian.net/browse/WSC-1916",
-        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "Jessica Molinari Lacerda",
-        "updated": "2026-12-18T15:30:14.434+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
-        ]
-      },
-      {
         "key": "WSC-1711",
         "url": "https://e2x.atlassian.net/browse/WSC-1711",
         "summary": "Mobile: PDP - Stylitics - SHOP CTA appears grayed out or disappears / images shrink when interacting with item images on mobile",
@@ -267,20 +306,6 @@
         "labels": [
           "Needs-QA",
           "accelerated"
-        ]
-      },
-      {
-        "key": "WSC-197",
-        "url": "https://e2x.atlassian.net/browse/WSC-197",
-        "summary": "CONTENT - component TwoColRow/TwoColTile - new mobile display option",
-        "status": "PENDING DEV DEPLOY",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T13:05:09.303+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
         ]
       },
       {
@@ -418,19 +443,6 @@
         "labels": []
       },
       {
-        "key": "WSC-1868",
-        "url": "https://e2x.atlassian.net/browse/WSC-1868",
-        "summary": "CONTENT - new Recently Viewed carousel",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T13:05:07.334+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1949",
         "url": "https://e2x.atlassian.net/browse/WSC-1949",
         "summary": "SLIM BANNER - content jumps when on more than 1 line",
@@ -477,19 +489,6 @@
         "updated": "2026-12-17T16:47:51.339+0000",
         "priority": "Not Set",
         "labels": []
-      },
-      {
-        "key": "WSC-173",
-        "url": "https://e2x.atlassian.net/browse/WSC-173",
-        "summary": "SEO - fix to product schema for PDP for reviews and ratings",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "Rafael Paranagu\u00e1",
-        "updated": "2026-12-17T16:21:30.213+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1915",
