@@ -1,20 +1,21 @@
 {
-  "lastUpdated": "2026-12-21T17:39:07.358824+00:00",
+  "lastUpdated": "2026-12-22T01:59:13.932946+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
-        "Ready to QA": 9,
+        "IN QA": 2,
+        "PENDING DEV DEPLOY": 3,
+        "Ready to QA": 8,
+        "Done": 441,
         "QA Approved": 6,
         "Blocked": 5,
-        "IN QA": 1,
         "Ready for Refinement": 3,
         "Ready": 13,
         "Deprecated": 24,
-        "Tech Review": 8,
-        "In Progress": 2,
+        "Tech Review": 5,
+        "In Progress": 1,
         "Backlog": 16,
-        "Done": 440,
         "To Do": 2,
         "IN UAT": 1,
         "READY FOR RELEASE": 1
@@ -25,15 +26,88 @@
         "key": "WSC-481",
         "url": "https://e2x.atlassian.net/browse/WSC-481",
         "summary": "CONTENT - Jumpoff Type 3 - Control of Title, Body & CTA alignment",
-        "status": "Ready to QA",
-        "statusCategory": "new",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
         "assignee": "Gerardo Romero",
-        "updated": "2026-12-21T15:57:25.734+0000",
+        "updated": "2026-12-21T22:51:25.597+0000",
         "priority": "Minor",
         "labels": [
           "Needs-QA",
           "manualQA"
         ]
+      },
+      {
+        "key": "WSC-1840",
+        "url": "https://e2x.atlassian.net/browse/WSC-1840",
+        "summary": "SEO - meta and OG changes on PDP",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-21T22:45:52.295+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1872",
+        "url": "https://e2x.atlassian.net/browse/WSC-1872",
+        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
+        "status": "IN QA",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T22:44:23.389+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1927",
+        "url": "https://e2x.atlassian.net/browse/WSC-1927",
+        "summary": "PLP/PDP - 'Added to Bag' amends ",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-21T22:43:14.772+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
+        "key": "WSC-1949",
+        "url": "https://e2x.atlassian.net/browse/WSC-1949",
+        "summary": "SLIM BANNER - content jumps when on more than 1 line",
+        "status": "PENDING DEV DEPLOY",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-21T22:35:37.825+0000",
+        "priority": "Minor",
+        "labels": []
+      },
+      {
+        "key": "WSC-197",
+        "url": "https://e2x.atlassian.net/browse/WSC-197",
+        "summary": "CONTENT - component TwoColRow/TwoColTile - new mobile display option",
+        "status": "Ready to QA",
+        "statusCategory": "new",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-21T22:35:31.339+0000",
+        "priority": "Minor",
+        "labels": [
+          "Needs-QA",
+          "manualQA"
+        ]
+      },
+      {
+        "key": "WSC-1928",
+        "url": "https://e2x.atlassian.net/browse/WSC-1928",
+        "summary": "White Stuff \u2013 SiteSpect SSL Certificate Renewal (January 2027)",
+        "status": "Done",
+        "statusCategory": "done",
+        "assignee": "Unassigned",
+        "updated": "2026-12-21T22:32:38.113+0000",
+        "priority": "Critical",
+        "labels": []
       },
       {
         "key": "WSC-1916",
@@ -72,33 +146,6 @@
         "priority": "Major",
         "labels": [
           "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1872",
-        "url": "https://e2x.atlassian.net/browse/WSC-1872",
-        "summary": "PDP FINISHING TOUCHES - 1 OF 3",
-        "status": "IN QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-21T12:44:32.402+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-197",
-        "url": "https://e2x.atlassian.net/browse/WSC-197",
-        "summary": "CONTENT - component TwoColRow/TwoColTile - new mobile display option",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-12-21T12:33:34.144+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA",
-          "manualQA"
         ]
       },
       {
@@ -309,19 +356,6 @@
         ]
       },
       {
-        "key": "WSC-1840",
-        "url": "https://e2x.atlassian.net/browse/WSC-1840",
-        "summary": "SEO - meta and OG changes on PDP",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T13:05:09.149+0000",
-        "priority": "Minor",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
         "key": "WSC-1845",
         "url": "https://e2x.atlassian.net/browse/WSC-1845",
         "summary": "SPIKE - changing format of colour name in PDP URLs",
@@ -371,17 +405,6 @@
         "labels": [
           "Needs-QA"
         ]
-      },
-      {
-        "key": "WSC-1928",
-        "url": "https://e2x.atlassian.net/browse/WSC-1928",
-        "summary": "White Stuff \u2013 SiteSpect SSL Certificate Renewal (January 2027)",
-        "status": "In Progress",
-        "statusCategory": "indeterminate",
-        "assignee": "Unassigned",
-        "updated": "2026-12-18T13:05:08.128+0000",
-        "priority": "Critical",
-        "labels": []
       },
       {
         "key": "WSC-1929",
@@ -440,17 +463,6 @@
         "assignee": "Gerardo Romero",
         "updated": "2026-12-18T13:05:07.346+0000",
         "priority": "Not Set",
-        "labels": []
-      },
-      {
-        "key": "WSC-1949",
-        "url": "https://e2x.atlassian.net/browse/WSC-1949",
-        "summary": "SLIM BANNER - content jumps when on more than 1 line",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T13:05:06.979+0000",
-        "priority": "Minor",
         "labels": []
       },
       {
@@ -515,17 +527,6 @@
         "labels": [
           "NO_QA_REQUIRED"
         ]
-      },
-      {
-        "key": "WSC-1927",
-        "url": "https://e2x.atlassian.net/browse/WSC-1927",
-        "summary": "PLP/PDP - 'Added to Bag' amends ",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-17T10:30:10.917+0000",
-        "priority": "Major",
-        "labels": []
       },
       {
         "key": "WSC-1902",
