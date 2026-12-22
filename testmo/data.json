@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T00:10:17.521103+00:00",
+  "lastUpdated": "2026-12-22T06:56:39.328641+00:00",
   "milestones": [
     {
       "id": 267,
@@ -561,7 +561,7 @@
         {
           "caseId": 156106,
           "testId": 2273833,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -2004,7 +2004,7 @@
         {
           "caseId": 156106,
           "testId": 2273706,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -3447,7 +3447,7 @@
         {
           "caseId": 156106,
           "testId": 2273579,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -4890,7 +4890,7 @@
         {
           "caseId": 156106,
           "testId": 2273452,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -6333,7 +6333,7 @@
         {
           "caseId": 156106,
           "testId": 2249358,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -7776,7 +7776,7 @@
         {
           "caseId": 156106,
           "testId": 2249231,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -9219,7 +9219,7 @@
         {
           "caseId": 156106,
           "testId": 2249104,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -10662,7 +10662,7 @@
         {
           "caseId": 156106,
           "testId": 2248977,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -12094,7 +12094,7 @@
         {
           "caseId": 156106,
           "testId": 2248733,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -13537,7 +13537,7 @@
         {
           "caseId": 156106,
           "testId": 2248606,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -14980,7 +14980,7 @@
         {
           "caseId": 156106,
           "testId": 2248479,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -16423,7 +16423,7 @@
         {
           "caseId": 156106,
           "testId": 2248352,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -17877,7 +17877,7 @@
         {
           "caseId": 156106,
           "testId": 2248190,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -19320,7 +19320,7 @@
         {
           "caseId": 156106,
           "testId": 2248063,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -20763,7 +20763,7 @@
         {
           "caseId": 156106,
           "testId": 2247936,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -22206,7 +22206,7 @@
         {
           "caseId": 156106,
           "testId": 2247809,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -23638,7 +23638,7 @@
         {
           "caseId": 156106,
           "testId": 2244119,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -25059,7 +25059,7 @@
         {
           "caseId": 156106,
           "testId": 2243992,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -26480,7 +26480,7 @@
         {
           "caseId": 156106,
           "testId": 2243865,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -27901,7 +27901,7 @@
         {
           "caseId": 156106,
           "testId": 2243738,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -29322,7 +29322,7 @@
         {
           "caseId": 156106,
           "testId": 2239975,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -30743,7 +30743,7 @@
         {
           "caseId": 156106,
           "testId": 2239848,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -32164,7 +32164,7 @@
         {
           "caseId": 156106,
           "testId": 2239721,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -33585,7 +33585,7 @@
         {
           "caseId": 156106,
           "testId": 2239594,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -35006,7 +35006,7 @@
         {
           "caseId": 156106,
           "testId": 2233106,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -36394,7 +36394,7 @@
         {
           "caseId": 156106,
           "testId": 2232979,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -37782,7 +37782,7 @@
         {
           "caseId": 156106,
           "testId": 2232852,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -39170,7 +39170,7 @@
         {
           "caseId": 156106,
           "testId": 2232725,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -40558,7 +40558,7 @@
         {
           "caseId": 156106,
           "testId": 2229361,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -41946,7 +41946,7 @@
         {
           "caseId": 156106,
           "testId": 2229234,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -43334,7 +43334,7 @@
         {
           "caseId": 156106,
           "testId": 2229107,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
@@ -44722,7 +44722,7 @@
         {
           "caseId": 156106,
           "testId": 2228980,
-          "name": "Fully OOS product shows OOS alert and all sizes in notInStock state [mocked]",
+          "name": "Fully OOS product shows OUT OF STOCK CTA and all sizes in notInStock state [mocked]",
           "tags": [],
           "statusId": 2,
           "status": "Passed",
