@@ -1,9 +1,10 @@
 {
-  "lastUpdated": "2026-12-23T18:45:34.145561+00:00",
+  "lastUpdated": "2026-12-23T23:58:56.642955+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
+        "Ready for Refinement": 4,
         "Tech Review": 8,
         "Deprecated": 25,
         "QA Approved": 9,
@@ -11,8 +12,7 @@
         "Ready to QA": 9,
         "In Progress": 1,
         "Done": 441,
-        "Blocked": 4,
-        "Ready for Refinement": 3,
+        "Blocked": 3,
         "Ready": 10,
         "Backlog": 16,
         "To Do": 2,
@@ -21,6 +21,19 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1584",
+        "url": "https://e2x.atlassian.net/browse/WSC-1584",
+        "summary": "[WSSD-632][Security] Active sessions remain valid after password reset",
+        "status": "Ready for Refinement",
+        "statusCategory": "new",
+        "assignee": "Unassigned",
+        "updated": "2026-12-23T19:20:23.299+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
       {
         "key": "WSC-1766",
         "url": "https://e2x.atlassian.net/browse/WSC-1766",
@@ -3061,19 +3074,6 @@
         "updated": "2026-09-02T16:31:15.574+0100",
         "priority": "Minor",
         "labels": []
-      },
-      {
-        "key": "WSC-1584",
-        "url": "https://e2x.atlassian.net/browse/WSC-1584",
-        "summary": "[WSSD-632][Security] Active sessions remain valid after password reset",
-        "status": "Blocked",
-        "statusCategory": "new",
-        "assignee": "Unassigned",
-        "updated": "2026-09-02T16:30:42.772+0100",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
       },
       {
         "key": "WSC-1341",
