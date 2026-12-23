@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-23T11:13:57.789873+00:00",
+  "lastUpdated": "2026-12-23T18:45:34.145561+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
+        "Tech Review": 8,
+        "Deprecated": 25,
         "QA Approved": 9,
-        "RETURNED BY QA": 2,
+        "RETURNED BY QA": 1,
         "Ready to QA": 9,
         "In Progress": 1,
         "Done": 441,
         "Blocked": 4,
         "Ready for Refinement": 3,
-        "Ready": 13,
-        "Deprecated": 24,
-        "Tech Review": 5,
+        "Ready": 10,
         "Backlog": 16,
         "To Do": 2,
         "IN UAT": 1,
@@ -21,6 +21,71 @@
       }
     },
     "tickets": [
+      {
+        "key": "WSC-1766",
+        "url": "https://e2x.atlassian.net/browse/WSC-1766",
+        "summary": "VSF - Monetate Removal (1 of 2)",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-23T13:24:38.192+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1767",
+        "url": "https://e2x.atlassian.net/browse/WSC-1767",
+        "summary": " CHECKOUT - Monetate Removal (2 of 2)",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-23T13:24:30.141+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1925",
+        "url": "https://e2x.atlassian.net/browse/WSC-1925",
+        "summary": "[WSSD-798] - Snyk Vulnerability: Improper Certificate Validation",
+        "status": "Deprecated",
+        "statusCategory": "done",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-23T13:16:22.078+0000",
+        "priority": "Critical",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1905",
+        "url": "https://e2x.atlassian.net/browse/WSC-1905",
+        "summary": "[WSSD-793] - [Snyk] Critical vulnerability: Command Injection in cross-spawn@7.0.6 (ad-caas-whitestuff)",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-23T13:14:54.417+0000",
+        "priority": "Major",
+        "labels": [
+          "NO_QA_REQUIRED"
+        ]
+      },
+      {
+        "key": "WSC-1868",
+        "url": "https://e2x.atlassian.net/browse/WSC-1868",
+        "summary": "CONTENT - new Recently Viewed carousel",
+        "status": "Tech Review",
+        "statusCategory": "indeterminate",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-23T12:34:57.295+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
       {
         "key": "WSC-1917",
         "url": "https://e2x.atlassian.net/browse/WSC-1917",
@@ -58,19 +123,6 @@
         "priority": "Major",
         "labels": [
           "security"
-        ]
-      },
-      {
-        "key": "WSC-1868",
-        "url": "https://e2x.atlassian.net/browse/WSC-1868",
-        "summary": "CONTENT - new Recently Viewed carousel",
-        "status": "RETURNED BY QA",
-        "statusCategory": "indeterminate",
-        "assignee": "Chiara Davies",
-        "updated": "2026-12-22T18:30:45.034+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
@@ -224,19 +276,6 @@
         ]
       },
       {
-        "key": "WSC-1905",
-        "url": "https://e2x.atlassian.net/browse/WSC-1905",
-        "summary": "[WSSD-793] - [Snyk] Critical vulnerability: Command Injection in cross-spawn@7.0.6 (ad-caas-whitestuff)",
-        "status": "QA Approved",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-20T15:23:23.619+0000",
-        "priority": "Major",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
         "key": "WSC-1504",
         "url": "https://e2x.atlassian.net/browse/WSC-1504",
         "summary": "ACCOUNT CREATION - post purchase sign up bug",
@@ -271,45 +310,6 @@
         "priority": "Minor",
         "labels": [
           "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1925",
-        "url": "https://e2x.atlassian.net/browse/WSC-1925",
-        "summary": "[WSSD-798] - Snyk Vulnerability: Improper Certificate Validation",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T16:16:00.594+0000",
-        "priority": "Critical",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1767",
-        "url": "https://e2x.atlassian.net/browse/WSC-1767",
-        "summary": " CHECKOUT - Monetate Removal (2 of 2)",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T15:42:39.508+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1766",
-        "url": "https://e2x.atlassian.net/browse/WSC-1766",
-        "summary": "VSF - Monetate Removal (1 of 2)",
-        "status": "Ready",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-18T15:39:06.934+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
         ]
       },
       {
