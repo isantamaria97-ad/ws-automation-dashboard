@@ -1,15 +1,14 @@
 {
-  "lastUpdated": "2026-12-23T00:11:57.644855+00:00",
+  "lastUpdated": "2026-12-23T11:13:57.789873+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
-        "IN QA": 1,
+        "QA Approved": 9,
         "RETURNED BY QA": 2,
-        "Ready to QA": 11,
+        "Ready to QA": 9,
         "In Progress": 1,
         "Done": 441,
-        "QA Approved": 6,
         "Blocked": 4,
         "Ready for Refinement": 3,
         "Ready": 13,
@@ -23,13 +22,39 @@
     },
     "tickets": [
       {
+        "key": "WSC-1917",
+        "url": "https://e2x.atlassian.net/browse/WSC-1917",
+        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-23T04:58:57.392+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1916",
+        "url": "https://e2x.atlassian.net/browse/WSC-1916",
+        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
+        "status": "QA Approved",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-23T04:41:46.507+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
         "key": "WSC-1915",
         "url": "https://e2x.atlassian.net/browse/WSC-1915",
         "summary": "Escape Constructor.io response JSON embedded in the ProductListing script tag (reflected XSS)",
-        "status": "IN QA",
+        "status": "QA Approved",
         "statusCategory": "indeterminate",
         "assignee": "Gerardo Romero",
-        "updated": "2026-12-22T18:38:44.054+0000",
+        "updated": "2026-12-23T04:18:58.708+0000",
         "priority": "Major",
         "labels": [
           "security"
@@ -85,32 +110,6 @@
         "updated": "2026-12-22T16:58:10.436+0000",
         "priority": "Not Set",
         "labels": []
-      },
-      {
-        "key": "WSC-1917",
-        "url": "https://e2x.atlassian.net/browse/WSC-1917",
-        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-22T16:30:49.425+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
-        ]
-      },
-      {
-        "key": "WSC-1916",
-        "url": "https://e2x.atlassian.net/browse/WSC-1916",
-        "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
-        "status": "Ready to QA",
-        "statusCategory": "new",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-22T16:29:28.416+0000",
-        "priority": "Major",
-        "labels": [
-          "security"
-        ]
       },
       {
         "key": "WSC-1840",
