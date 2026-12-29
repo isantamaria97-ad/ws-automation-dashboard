@@ -1,13 +1,14 @@
 {
-  "lastUpdated": "2026-12-29T12:03:36.327556+00:00",
+  "lastUpdated": "2026-12-29T22:01:28.339820+00:00",
   "jira": {
     "summary": {
       "total": 531,
       "byStatus": {
-        "QA Approved": 9,
+        "IN UAT": 5,
         "Tech Review": 8,
         "Ready to QA": 9,
         "In Progress": 1,
+        "QA Approved": 5,
         "Ready": 10,
         "RETURNED BY QA": 1,
         "Blocked": 3,
@@ -16,32 +17,31 @@
         "Done": 441,
         "Backlog": 16,
         "To Do": 2,
-        "IN UAT": 1,
         "READY FOR RELEASE": 1
       }
     },
     "tickets": [
       {
-        "key": "WSC-1917",
-        "url": "https://e2x.atlassian.net/browse/WSC-1917",
-        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
-        "status": "QA Approved",
+        "key": "WSC-1905",
+        "url": "https://e2x.atlassian.net/browse/WSC-1905",
+        "summary": "[WSSD-793] - [Snyk] Critical vulnerability: Command Injection in cross-spawn@7.0.6 (ad-caas-whitestuff)",
+        "status": "IN UAT",
         "statusCategory": "indeterminate",
-        "assignee": "Gerardo Romero",
-        "updated": "2026-12-24T13:22:25.880+0000",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2026-12-29T16:45:33.068+0000",
         "priority": "Major",
         "labels": [
-          "security"
+          "NO_QA_REQUIRED"
         ]
       },
       {
         "key": "WSC-1916",
         "url": "https://e2x.atlassian.net/browse/WSC-1916",
         "summary": "Validate the Amplience preview domain (unescaped regex, unvalidated cookie write, previewDomain override)",
-        "status": "QA Approved",
+        "status": "IN UAT",
         "statusCategory": "indeterminate",
         "assignee": "Gerardo Romero",
-        "updated": "2026-12-24T13:21:43.499+0000",
+        "updated": "2026-12-29T16:27:17.380+0000",
         "priority": "Major",
         "labels": [
           "security"
@@ -51,10 +51,23 @@
         "key": "WSC-1915",
         "url": "https://e2x.atlassian.net/browse/WSC-1915",
         "summary": "Escape Constructor.io response JSON embedded in the ProductListing script tag (reflected XSS)",
-        "status": "QA Approved",
+        "status": "IN UAT",
         "statusCategory": "indeterminate",
         "assignee": "Gerardo Romero",
-        "updated": "2026-12-24T13:21:24.573+0000",
+        "updated": "2026-12-29T16:26:58.740+0000",
+        "priority": "Major",
+        "labels": [
+          "security"
+        ]
+      },
+      {
+        "key": "WSC-1917",
+        "url": "https://e2x.atlassian.net/browse/WSC-1917",
+        "summary": "Harden Adyen webhook auth: fail closed when the basic-auth token is unset and validate all items before processing",
+        "status": "IN UAT",
+        "statusCategory": "indeterminate",
+        "assignee": "Gerardo Romero",
+        "updated": "2026-12-29T16:23:53.420+0000",
         "priority": "Major",
         "labels": [
           "security"
@@ -348,19 +361,6 @@
         "assignee": "enmanuel.ramirez",
         "updated": "2026-12-23T13:16:22.078+0000",
         "priority": "Critical",
-        "labels": [
-          "NO_QA_REQUIRED"
-        ]
-      },
-      {
-        "key": "WSC-1905",
-        "url": "https://e2x.atlassian.net/browse/WSC-1905",
-        "summary": "[WSSD-793] - [Snyk] Critical vulnerability: Command Injection in cross-spawn@7.0.6 (ad-caas-whitestuff)",
-        "status": "QA Approved",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-23T13:14:54.417+0000",
-        "priority": "Major",
         "labels": [
           "NO_QA_REQUIRED"
         ]
