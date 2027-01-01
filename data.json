@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2027-01-01T12:15:31.175533+00:00",
+  "lastUpdated": "2027-01-01T21:59:17.599896+00:00",
   "jira": {
     "summary": {
       "total": 544,
       "byStatus": {
-        "Tech Review": 8,
-        "Ready": 19,
         "Blocked": 4,
+        "In Progress": 2,
+        "Tech Review": 7,
+        "Ready": 19,
         "Ready for Refinement": 7,
         "QA Approved": 5,
         "RETURNED BY QA": 1,
         "IN UAT": 5,
         "Ready to QA": 9,
-        "In Progress": 1,
         "Deprecated": 25,
         "Done": 441,
         "Backlog": 16,
@@ -22,25 +22,38 @@
     },
     "tickets": [
       {
+        "key": "WSC-1790",
+        "url": "https://e2x.atlassian.net/browse/WSC-1790",
+        "summary": "SECURITY - block public access to DEV & UAT",
+        "status": "Blocked",
+        "statusCategory": "new",
+        "assignee": "enmanuel.ramirez",
+        "updated": "2027-01-01T20:14:11.824+0000",
+        "priority": "Major",
+        "labels": [
+          "Needs-QA"
+        ]
+      },
+      {
+        "key": "WSC-1629",
+        "url": "https://e2x.atlassian.net/browse/WSC-1629",
+        "summary": "SPIKE - product family for multi-item products (PLP/PDP)",
+        "status": "In Progress",
+        "statusCategory": "indeterminate",
+        "assignee": "Se\u00e1n Gray",
+        "updated": "2027-01-01T20:00:01.442+0000",
+        "priority": "Major",
+        "labels": []
+      },
+      {
         "key": "WSC-1845",
         "url": "https://e2x.atlassian.net/browse/WSC-1845",
         "summary": "SPIKE - changing format of colour name in PDP URLs",
         "status": "Tech Review",
         "statusCategory": "indeterminate",
         "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-31T14:31:51.432+0000",
+        "updated": "2027-01-01T19:41:31.001+0000",
         "priority": "Minor",
-        "labels": []
-      },
-      {
-        "key": "WSC-1629",
-        "url": "https://e2x.atlassian.net/browse/WSC-1629",
-        "summary": "SPIKE - product family for multi-item products (PLP/PDP)",
-        "status": "Tech Review",
-        "statusCategory": "indeterminate",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-31T14:20:54.267+0000",
-        "priority": "Major",
         "labels": []
       },
       {
@@ -50,7 +63,7 @@
         "status": "Tech Review",
         "statusCategory": "indeterminate",
         "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-31T14:18:11.885+0000",
+        "updated": "2027-01-01T19:26:36.804+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
@@ -249,19 +262,6 @@
         "statusCategory": "indeterminate",
         "assignee": "Gerardo Romero",
         "updated": "2026-12-31T13:04:10.789+0000",
-        "priority": "Major",
-        "labels": [
-          "Needs-QA"
-        ]
-      },
-      {
-        "key": "WSC-1790",
-        "url": "https://e2x.atlassian.net/browse/WSC-1790",
-        "summary": "SECURITY - block public access to DEV & UAT",
-        "status": "Blocked",
-        "statusCategory": "new",
-        "assignee": "enmanuel.ramirez",
-        "updated": "2026-12-31T13:03:40.491+0000",
         "priority": "Major",
         "labels": [
           "Needs-QA"
